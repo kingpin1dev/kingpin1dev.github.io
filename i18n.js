@@ -60,6 +60,7 @@
     // ── page head
     "Kingpindev — Interactive Digital Universe": "Kingpindev — Interactive Digital Universe",
     "Kingpindev, bağımsız geliştirici Burak PEKEL'in dijital kimliği: Windows uygulamaları, web servisleri, sinematik video editleri ve UI/UX tasarımı.": "Kingpindev is the digital identity of independent developer Burak PEKEL: Windows apps, web services, cinematic video edits and UI/UX design.",
+    "Windows uygulamaları": "Windows apps", "Uygulama sesi mikseri": "App volume mixer", "Masaüstü yığınları": "Desktop stacks", "Sonar tepsi kontrolleri": "Sonar tray controls", "Alt ile pencere taşıma": "Alt-drag window moving", "Klasör düzenleyici": "Folder organizer", "İnternet radyosu": "Internet radio", "Spotify yerel dosyaları": "Spotify Local Files", "Makro klavye": "Macro keyboard", "Discord botu": "Discord bot", "LoL Discord botu": "League of Legends Discord bot", "Windows için Dinamik Ada": "Dynamic Island for Windows", "Burak PEKEL (Kingpindev): Windows uygulamaları geliştiricisi": "Burak PEKEL (Kingpindev): Windows app developer", "Burak PEKEL'in Windows uygulamaları: Notchify, Mixora, LunaDock, GlideSnap, vOrganizer ve daha fazlası. Ayrıca Discord botları, sinematik video editleri ve UI/UX tasarımı.": "Burak PEKEL's Windows apps: Notchify, Mixora, LunaDock, GlideSnap, vOrganizer and more. Plus Discord bots, cinematic video edits and UI/UX design.",
     "Burak PEKEL | kingpin1dev": "Burak PEKEL | kingpin1dev",
 
     // ── navigation
