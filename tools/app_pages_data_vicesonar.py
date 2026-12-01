@@ -37,6 +37,9 @@ EN = {
         ]),
     ],
     "changelog": [
+        ("3.7.2", "2026", "Startup fix", [
+            "Fixed an issue where the app could launch twice at Windows startup after updating from an older version.",
+        ]),
         ("3.4.5", "2026", "ChatMix wheel fix", [
             "Fixed the hardware ChatMix wheel so the widget follows it correctly.",
         ]),
@@ -135,6 +138,7 @@ TR = {
         ]),
     ],
     "changelog": [
+        ("3.7.2", "2026", "Başlangıç düzeltmesi", ["Eski bir sürümden güncelledikten sonra uygulamanın Windows başlangıcında iki kez açılabilmesi sorunu düzeltildi."]),
         ("3.4.5", "2026", "ChatMix tekerleği düzeltmesi", ["Donanım ChatMix tekerleğinin widget tarafından doğru izlenmesi düzeltildi."]),
         ("3.4.4", "2026", "Windows ile başlatma düzeltmesi", ["Windows ile başlatma seçeneği, yükleyicinin oluşturduğu kısayoldan çalışacak şekilde düzeltildi."]),
         ("3.4.3", "2026", "Uygulama yürütme takma adı", ["VICE Sonar'ın terminalden ya da Çalıştır kutusundan başlatılabilmesi için uygulama yürütme takma adı eklendi."]),
