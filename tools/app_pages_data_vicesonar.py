@@ -1,6 +1,6 @@
 """Content for the VICE Sonar side pages and home extras (English and Turkish).
 
-Facts: the project's README and handoff notes (versions, features, Lite/Full split) and the live VICE Sonar page.
+Facts: the project's README and handoff notes (versions, features) and the live VICE Sonar page.
 VICE Sonar is an independent app and is not affiliated with SteelSeries. Competitor notes stick to what the vendors state themselves.
 """
 
@@ -12,8 +12,7 @@ EN = {
             ("What is VICE Sonar?", "VICE Sonar is a small always-on-top widget for Windows that controls SteelSeries Sonar for you: channel volumes, mutes, ChatMix, EQ profiles and GameSense RGB, without opening the main SteelSeries GG window."),
             ("What do I need?", "Windows 10 or 11, and SteelSeries GG installed and running with the Sonar app active. VICE Sonar talks to Sonar, so it needs it."),
             ("Is it made by SteelSeries?", "No. VICE Sonar is an independent app by Kingpindev and is not affiliated with or endorsed by SteelSeries."),
-            ("Where do I get it?", "From the Microsoft Store (the full version), or as the free Lite build from the project's GitHub releases."),
-            ("What is the difference between Lite and the Store version?", "Lite has master volume and mute, favourite EQ profiles, RGB lighting, bubble mode, the tray and 7 languages. The Store version adds ChatMix, every audio channel with output switching, and all EQ profiles."),
+            ("Where do I get it?", "From the Microsoft Store."),
             ("Which languages does it speak?", "Türkçe, English, Français, Русский, Deutsch, Español and العربية, with instant switching."),
         ]),
         ("Audio and ChatMix", [
@@ -47,15 +46,14 @@ EN = {
         ("3.4.3", "2026", "App execution alias", [
             "Added an app execution alias so VICE Sonar can be started from a terminal or the Run box.",
         ]),
-        ("3.4.2", "2026", "Lite and Full", [
-            "Free Lite build on GitHub and the full version on the Microsoft Store.",
+        ("3.4.2", "2026", "Microsoft Store release", [
             "Audio channels, ChatMix, EQ profiles, GameSense RGB, bubble mode, system tray, 7 themes and 7 languages.",
         ]),
     ],
     "press": {
         "oneliner": "VICE Sonar is a small always-on-top Windows widget that controls SteelSeries Sonar: volume, ChatMix, EQ and RGB.",
         "short": "VICE Sonar puts your SteelSeries Sonar controls in a compact widget: every channel's volume and mute, ChatMix, per-device EQ profiles and GameSense RGB, plus a bubble mode and 7 themes. It is an independent app and is not affiliated with SteelSeries.",
-        "long": "VICE Sonar is a sleek, always-on-top desktop widget for Windows 10 and 11 that controls SteelSeries GG Sonar without opening the main app. It offers volume sliders and mute toggles for Master, Game, Chat, Media, Aux and Mic, a ChatMix balance that follows the hardware wheel, per-channel output device switching, your saved Sonar EQ presets for every device, and GameSense RGB lighting with presets. The window is borderless and draggable, can shrink to a floating bubble, hides from the taskbar, lives in the tray and remembers where you put it. Seven themes, a horizontal layout, adjustable transparency, volume hotkeys and 7 interface languages (Türkçe, English, Français, Русский, Deutsch, Español, العربية) make it fit any setup. The full version is on the Microsoft Store; a free Lite build is available on GitHub. VICE Sonar is an independent app and is not affiliated with or endorsed by SteelSeries.",
+        "long": "VICE Sonar is a sleek, always-on-top desktop widget for Windows 10 and 11 that controls SteelSeries GG Sonar without opening the main app. It offers volume sliders and mute toggles for Master, Game, Chat, Media, Aux and Mic, a ChatMix balance that follows the hardware wheel, per-channel output device switching, your saved Sonar EQ presets for every device, and GameSense RGB lighting with presets. The window is borderless and draggable, can shrink to a floating bubble, hides from the taskbar, lives in the tray and remembers where you put it. Seven themes, a horizontal layout, adjustable transparency, volume hotkeys and 7 interface languages (Türkçe, English, Français, Русский, Deutsch, Español, العربية) make it fit any setup. It is available on the Microsoft Store. VICE Sonar is an independent app and is not affiliated with or endorsed by SteelSeries.",
         "facts": [
             ("Name", "VICE Sonar"),
             ("Developer", "Kingpindev (Burak Pekel)"),
@@ -63,7 +61,7 @@ EN = {
             ("Requires", "SteelSeries GG with Sonar installed and running"),
             ("Category", "Utilities, audio"),
             ("Languages", "Türkçe, English, Français, Русский, Deutsch, Español, العربية"),
-            ("Versions", "Full on the Microsoft Store, free Lite on GitHub"),
+            ("Availability", "Microsoft Store"),
             ("Website", "vicesonar.kingpindev.com"),
             ("Press contact", CONTACT),
         ],
@@ -112,8 +110,7 @@ TR = {
             ("VICE Sonar nedir?", "VICE Sonar, Windows için küçük ve her zaman üstte duran bir widget'tır. SteelSeries Sonar'ı sizin yerinize yönetir: kanal sesleri, sessize alma, ChatMix, EQ profilleri ve GameSense RGB; ana SteelSeries GG penceresini açmadan."),
             ("Neye ihtiyacım var?", "Windows 10 ya da 11 ve kurulu, çalışan, Sonar uygulaması etkin SteelSeries GG. VICE Sonar Sonar ile konuşur, o yüzden onu ister."),
             ("SteelSeries mı yaptı?", "Hayır. VICE Sonar, Kingpindev'in bağımsız bir uygulamasıdır; SteelSeries ile bağlantılı değildir ve onun tarafından onaylanmamıştır."),
-            ("Nereden edinirim?", "Microsoft Store'dan (tam sürüm) ya da projenin GitHub sürümlerinden ücretsiz Lite yapısı olarak."),
-            ("Lite ile Store sürümü arasındaki fark nedir?", "Lite'ta ana ses ve sessize alma, favori EQ profilleri, RGB aydınlatma, balon modu, tepsi ve 7 dil var. Store sürümü ChatMix'i, tüm ses kanallarını çıkış değiştirmeyle ve tüm EQ profillerini ekler."),
+            ("Nereden edinirim?", "Microsoft Store'dan."),
             ("Hangi dillerde?", "Türkçe, English, Français, Русский, Deutsch, Español ve العربية; anında geçişle."),
         ]),
         ("Ses ve ChatMix", [
@@ -141,15 +138,14 @@ TR = {
         ("3.4.5", "2026", "ChatMix tekerleği düzeltmesi", ["Donanım ChatMix tekerleğinin widget tarafından doğru izlenmesi düzeltildi."]),
         ("3.4.4", "2026", "Windows ile başlatma düzeltmesi", ["Windows ile başlatma seçeneği, yükleyicinin oluşturduğu kısayoldan çalışacak şekilde düzeltildi."]),
         ("3.4.3", "2026", "Uygulama yürütme takma adı", ["VICE Sonar'ın terminalden ya da Çalıştır kutusundan başlatılabilmesi için uygulama yürütme takma adı eklendi."]),
-        ("3.4.2", "2026", "Lite ve Tam sürüm", [
-            "GitHub'da ücretsiz Lite yapısı ve Microsoft Store'da tam sürüm.",
+        ("3.4.2", "2026", "Microsoft Store sürümü", [
             "Ses kanalları, ChatMix, EQ profilleri, GameSense RGB, balon modu, sistem tepsisi, 7 tema ve 7 dil.",
         ]),
     ],
     "press": {
         "oneliner": "VICE Sonar, SteelSeries Sonar'ı yöneten küçük, her zaman üstte duran bir Windows widget'ıdır: ses, ChatMix, EQ ve RGB.",
         "short": "VICE Sonar, SteelSeries Sonar kontrollerinizi kompakt bir widget'a koyar: her kanalın sesi ve sessize alması, ChatMix, cihaz başına EQ profilleri ve GameSense RGB; ayrıca balon modu ve 7 tema. Bağımsız bir uygulamadır ve SteelSeries ile bağlantılı değildir.",
-        "long": "VICE Sonar, Windows 10 ve 11 için, ana uygulamayı açmadan SteelSeries GG Sonar'ı yöneten şık ve her zaman üstte duran bir masaüstü widget'ıdır. Ana, Oyun, Sohbet, Medya, Aux ve Mikrofon için ses kaydırıcıları ve sessize alma düğmeleri, donanım tekerleğini izleyen bir ChatMix dengesi, kanal başına çıkış cihazı değiştirme, her cihaz için kayıtlı Sonar EQ ön ayarlarınız ve ön ayarlı GameSense RGB aydınlatma sunar. Pencere çerçevesiz ve sürüklenebilirdir, yüzen bir balona küçülebilir, görev çubuğundan saklanır, tepsiden çalışır ve koyduğunuz yeri hatırlar. Yedi tema, yatay düzen, ayarlanabilir şeffaflık, ses kısayolları ve 7 arayüz dili (Türkçe, English, Français, Русский, Deutsch, Español, العربية) her kuruluma uymasını sağlar. Tam sürüm Microsoft Store'da; ücretsiz Lite yapısı GitHub'da. VICE Sonar bağımsız bir uygulamadır; SteelSeries ile bağlantılı değildir ve onun tarafından onaylanmamıştır.",
+        "long": "VICE Sonar, Windows 10 ve 11 için, ana uygulamayı açmadan SteelSeries GG Sonar'ı yöneten şık ve her zaman üstte duran bir masaüstü widget'ıdır. Ana, Oyun, Sohbet, Medya, Aux ve Mikrofon için ses kaydırıcıları ve sessize alma düğmeleri, donanım tekerleğini izleyen bir ChatMix dengesi, kanal başına çıkış cihazı değiştirme, her cihaz için kayıtlı Sonar EQ ön ayarlarınız ve ön ayarlı GameSense RGB aydınlatma sunar. Pencere çerçevesiz ve sürüklenebilirdir, yüzen bir balona küçülebilir, görev çubuğundan saklanır, tepsiden çalışır ve koyduğunuz yeri hatırlar. Yedi tema, yatay düzen, ayarlanabilir şeffaflık, ses kısayolları ve 7 arayüz dili (Türkçe, English, Français, Русский, Deutsch, Español, العربية) her kuruluma uymasını sağlar. Microsoft Store'da bulunur. VICE Sonar bağımsız bir uygulamadır; SteelSeries ile bağlantılı değildir ve onun tarafından onaylanmamıştır.",
         "facts": [
             ("Ad", "VICE Sonar"),
             ("Geliştirici", "Kingpindev (Burak Pekel)"),
@@ -157,7 +153,7 @@ TR = {
             ("Gereksinim", "Kurulu ve çalışan SteelSeries GG ve Sonar"),
             ("Kategori", "Yardımcı programlar, ses"),
             ("Diller", "Türkçe, English, Français, Русский, Deutsch, Español, العربية"),
-            ("Sürümler", "Microsoft Store'da tam sürüm, GitHub'da ücretsiz Lite"),
+            ("Edinme", "Microsoft Store"),
             ("Web sitesi", "vicesonar.kingpindev.com"),
             ("Basın iletişimi", CONTACT),
         ],
