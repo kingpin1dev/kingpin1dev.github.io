@@ -37,6 +37,12 @@ EN = {
         ]),
     ],
     "changelog": [
+        ("3.7.4", "2026", "Your language, a GG shortcut and a smaller download", [
+            "The app now starts in your Windows display language on first launch. You can still change it in Settings.",
+            "New \"Open SteelSeries GG\" button in the tray popup.",
+            "Smaller download size.",
+            "After several weeks of regular use, the app asks once whether you would like to rate it in the Store.",
+        ]),
         ("3.7.2", "2026", "Startup fix", [
             "Fixed an issue where the app could launch twice at Windows startup after updating from an older version.",
         ]),
@@ -138,6 +144,12 @@ TR = {
         ]),
     ],
     "changelog": [
+        ("3.7.4", "2026", "Dilinizde açılış, GG kısayolu ve daha küçük indirme", [
+            "Uygulama ilk açılışta Windows arayüz dilinde başlıyor. Dilini Ayarlar'dan yine değiştirebilirsiniz.",
+            "Tepsi açılır penceresine \"SteelSeries GG'yi Aç\" düğmesi eklendi.",
+            "İndirme boyutu küçüldü.",
+            "Birkaç hafta düzenli kullandıktan sonra uygulama, Store'da puan vermek isteyip istemediğinizi bir kez soruyor.",
+        ]),
         ("3.7.2", "2026", "Başlangıç düzeltmesi", ["Eski bir sürümden güncelledikten sonra uygulamanın Windows başlangıcında iki kez açılabilmesi sorunu düzeltildi."]),
         ("3.4.5", "2026", "ChatMix tekerleği düzeltmesi", ["Donanım ChatMix tekerleğinin widget tarafından doğru izlenmesi düzeltildi."]),
         ("3.4.4", "2026", "Windows ile başlatma düzeltmesi", ["Windows ile başlatma seçeneği, yükleyicinin oluşturduğu kısayoldan çalışacak şekilde düzeltildi."]),
