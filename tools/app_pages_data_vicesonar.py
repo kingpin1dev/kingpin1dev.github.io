@@ -30,6 +30,8 @@ EN = {
             ("Can I change how it looks?", "Yes. There are 7 themes (Sunlight, Moonlight, Orbit, Aqua, Eris, Cyber and Spider Lily), a horizontal layout, and a transparency slider from 40 to 100 per cent."),
             ("Does it clutter my taskbar?", "No. It has no taskbar entry. It lives in the system tray, and it remembers where you placed it."),
             ("Does it start with Windows?", "It can. Start with Windows is an option in Settings."),
+            ("Does it show my headset battery?", "Yes, on supported wireless headsets, over the USB dongle or Bluetooth."),
+            ("Can I open the GG window from VICE Sonar?", "Yes. The tray popup has an Open SteelSeries GG button."),
         ]),
         ("Privacy and support", [
             ("Does VICE Sonar collect my data?", "No. There is no account, analytics or advertising. The widget talks to the Sonar service on your own PC and keeps its settings on your device. See the privacy page."),
@@ -137,6 +139,8 @@ TR = {
             ("Görünümünü değiştirebilir miyim?", "Evet. 7 tema (Sunlight, Moonlight, Orbit, Aqua, Eris, Cyber ve Spider Lily), yatay düzen ve yüzde 40'tan 100'e şeffaflık kaydırıcısı var."),
             ("Görev çubuğumu kalabalıklaştırır mı?", "Hayır. Görev çubuğunda girişi yoktur. Sistem tepsisinde durur ve nereye koyduğunuzu hatırlar."),
             ("Windows ile birlikte açılır mı?", "İsterseniz. Windows ile başlatma Ayarlar'da bir seçenektir."),
+            ("Kulaklık pil seviyesini gösterir mi?", "Evet, desteklenen kablosuz kulaklıklarda USB alıcı ya da Bluetooth üzerinden."),
+            ("VICE Sonar'dan GG penceresini açabilir miyim?", "Evet. Tepsi penceresinde SteelSeries GG'yi Aç düğmesi var."),
         ]),
         ("Gizlilik ve destek", [
             ("VICE Sonar verilerimi topluyor mu?", "Hayır. Hesap, analiz ya da reklam yoktur. Widget kendi bilgisayarınızdaki Sonar hizmetiyle konuşur ve ayarlarını cihazınızda tutar. Gizlilik sayfasına bakın."),
@@ -238,6 +242,8 @@ SCENES = [
     [[0, {"view": "flyout", "tab": "rgb"}]],
     None,
     [[0, {"view": "settings", "tab": "audio"}]],
+    None,
+    None,
     None,
 ]
 
