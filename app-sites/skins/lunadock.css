@@ -50,6 +50,8 @@ body.sk-lunadock .btn-g{background:#fff;color:var(--text);border-color:var(--lin
 body.sk-lunadock .btn-g:hover{background:var(--s3)}
 body.sk-lunadock .trust{color:var(--soft)}body.sk-lunadock .trust .rate{color:var(--text)}
 body.sk-lunadock .stage{isolation:isolate}
+body.sk-lunadock #demo.stage{width:min(1480px,calc(100vw - 64px));max-width:none;margin-left:50%;transform:translateX(-50%)}
+@media(max-width:760px){body.sk-lunadock #demo.stage{width:100%;margin-left:0;transform:none}}
 body.sk-lunadock .stage::after,body.sk-lunadock .stage::before{display:none}
 body.sk-lunadock .stage .stage-frame,body.sk-lunadock .stage-frame{border:0;border-radius:0;box-shadow:none;background:transparent;overflow:visible}
 body.sk-lunadock .stage .stage-frame{transform:none!important}

@@ -10,11 +10,13 @@
  const buttons=new Map();let ready=false,pack=0,edge=0;
  // This demo responds to the card width instead of scaling its text and buttons down with the desktop canvas.
  const frame=window.frameElement;
+ const heightFor=width=>width<=760?Math.ceil(width*9/16+360):Math.max(600,Math.ceil((Math.min(width,1560)-376)*9/16+157));
  if(frame){
   const box=frame.parentElement;
   const fit=()=>{
    const width=Math.round(box.clientWidth);if(!width)return;
-   const height=width<=760?Math.ceil(width*9/16+360):600;
+   const height=heightFor(width);
+   app.style.setProperty('--presentation-height',height+'px');
    if(frame.style.transform!=='none')frame.style.transform='none';
    if(frame.style.width!==width+'px')frame.style.width=width+'px';
    if(frame.style.height!==height+'px')frame.style.height=height+'px';
@@ -24,7 +26,7 @@
   new ResizeObserver(fit).observe(box);
   new MutationObserver(()=>{if(frame.style.transform!=='none')requestAnimationFrame(fit);}).observe(frame,{attributes:true,attributeFilter:['style']});
   frame.addEventListener('load',fit);requestAnimationFrame(fit);
- }
+ }else new ResizeObserver(()=>app.style.setProperty('--presentation-height',heightFor(app.clientWidth)+'px')).observe(app);
  for(const [side,keys] of [['left',['type','date','games','preview']],['right',['looks','edge','center','settings']]]){
   const nav=document.createElement('nav');nav.className='demo-actions '+side;
   for(const key of keys){const button=document.createElement('button');button.dataset.demoAction=key;button.disabled=true;buttons.set(key,button);nav.append(button);button.onclick=()=>activate(key);}

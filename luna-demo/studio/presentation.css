@@ -1,7 +1,7 @@
 /* Public website presentation. Desktop pixels and interactions remain in desktop.js / live.js. */
 html:has(body.presentation) { color-scheme:light; background:transparent; }
 body.presentation { color-scheme:light; --card:#fff; --line:#d5ddea; --text:#334764; --muted:#72809a; background:transparent; }
-.presentation .app { position:relative; display:grid; grid-template-columns:140px minmax(0,1fr) 140px; grid-template-rows:44px 1fr 44px; gap:0 22px; max-width:1264px; height:600px; margin:auto; padding:20px 16px; }
+.presentation .app { position:relative; display:grid; grid-template-columns:140px minmax(0,1fr) 140px; grid-template-rows:44px 1fr 44px; gap:0 22px; max-width:1560px; height:var(--presentation-height,600px); margin:auto; padding:20px 16px; }
 .presentation .stage { grid-column:2; grid-row:2; width:100%; align-self:center; display:block; border:10px solid #111827; border-top-width:11px; border-bottom-width:18px; border-radius:15px; background:#111827; box-shadow:0 25px 55px rgba(42,65,111,.3),0 0 0 2px #64748b40; }
 .presentation canvas { display:block; width:100%; height:auto; max-height:none; aspect-ratio:16/9; border-radius:3px; }
 .demo-kicker { grid-column:1/-1; grid-row:1; align-self:center; justify-self:center; font-size:11px; font-weight:700; letter-spacing:.16em; color:#657794; }

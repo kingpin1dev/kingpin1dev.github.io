@@ -156,7 +156,7 @@ def shell(slug: str, app: dict, lang: str, kind: str, title: str, desc: str, bod
     if sk:
         fonts_head = ""
         skin_link = (f'\n<link rel="stylesheet" href="/app-sites/layouts.css?v={ASSET_V}">'
-                     f'\n<link rel="stylesheet" href="/app-sites/skins/{slug}.css?v={"20261203-demo" if slug == "lunadock" else ASSET_V}">')
+                     f'\n<link rel="stylesheet" href="/app-sites/skins/{slug}.css?v={"20261203-demo-large" if slug == "lunadock" else ASSET_V}">')
     else:
         fonts_head = ('<link rel="preconnect" href="https://fonts.googleapis.com">\n<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
                       '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">\n')
