@@ -3924,15 +3924,9 @@
       document.dispatchEvent(new MouseEvent('mousemove', { clientX: r.left + e.data.x * k, clientY: r.top + e.data.y * k }));
     });
 
-    // LunaDock: a desktop with its stacks (luna-demo/luna-demo.js).
-    let ldEl = null;
+    // LunaDock uses the same reviewed live demo as its dedicated site.
     function lunaDemo() {
-      if (!ldEl) {
-        ldEl = document.createElement('div');
-        const mount = () => window.LunaDemo && window.LunaDemo.mount(ldEl, { img: 'img/', lang: window.KPD_LANG || 'tr' });
-        if (window.LunaDemo) requestAnimationFrame(mount); else addEventListener('load', mount, { once: true });
-      }
-      return ldEl;
+      return frameDemo('lunadock', '/luna-demo/studio/index.html?v=20261203&lang=' + (window.KPD_LANG || 'tr'), 1100, 734, 'LunaDock live demo')();
     }
 
     // Script demos that mount into a plain element: BokMail, GlideSnap, Goliath.
@@ -4980,7 +4974,6 @@
   <script src="/notchify-demo/island-demo.js?v=20261110" defer></script>
   <script src="/mixora-demo/mixora-demo.js?v=20261110" defer></script>
   <script src="/sonar-demo/sonar-demo.js" defer></script>
-  <script src="/luna-demo/luna-demo.js?v=mixora1" defer></script>
   <script src="/bokmail-demo/bokmail-demo.js" defer></script>
   <script src="/glidesnap-demo/glidesnap-demo.js" defer></script>
   <script src="/goliath-demo/goliath-demo.js" defer></script>

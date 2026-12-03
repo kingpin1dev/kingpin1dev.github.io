@@ -1,0 +1,906 @@
+{
+  "source": "LunaDock --export-mockup-assets (Views/DesktopRenderer.cs)",
+  "genericExtensions": [
+    ".7z",
+    ".blend",
+    ".docx",
+    ".json",
+    ".md",
+    ".pdf",
+    ".pptx",
+    ".stl",
+    ".ts",
+    ".txt",
+    ".xlsx"
+  ],
+  "items": [
+    {
+      "id": "item00",
+      "file": "Akustik demo.mp3",
+      "virtual": null,
+      "name": "Akustik demo.mp3",
+      "isDirectory": false,
+      "kind": "Music",
+      "category": null,
+      "modified": "2026-12-03T10:00:00",
+      "created": "2026-12-03T08:37:43",
+      "size": 0,
+      "icons": {
+        "48@1x": "icons/item00-48@1x.png",
+        "56@2x": "icons/item00-56@2x.png",
+        "64@1x": "icons/item00-64@1x.png",
+        "64@2x": "icons/item00-64@2x.png",
+        "80@1x": "icons/item00-80@1x.png",
+        "80@2x": "icons/item00-80@2x.png"
+      }
+    },
+    {
+      "id": "item01",
+      "file": "Bütçe 2026.xlsx",
+      "virtual": null,
+      "name": "Bütçe 2026.xlsx",
+      "isDirectory": false,
+      "kind": "Spreadsheets",
+      "category": null,
+      "modified": "2026-12-03T02:47:00",
+      "created": "2026-12-03T08:37:43",
+      "size": 0,
+      "icons": {
+        "48@1x": "icons/item01-48@1x.png",
+        "48@2x": "icons/item01-48@2x.png",
+        "56@1x": "icons/item01-56@1x.png",
+        "56@2x": "icons/item01-56@2x.png",
+        "64@1x": "icons/item01-64@1x.png",
+        "64@2x": "icons/item01-64@2x.png",
+        "80@1x": "icons/item01-80@1x.png",
+        "80@2x": "icons/item01-80@2x.png"
+      }
+    },
+    {
+      "id": "item02",
+      "file": "Deniz kenarı.jpg",
+      "virtual": null,
+      "name": "Deniz kenarı.jpg",
+      "isDirectory": false,
+      "kind": "Images",
+      "category": null,
+      "modified": "2026-12-02T19:34:00",
+      "created": "2026-12-03T08:37:43",
+      "size": 51100,
+      "icons": {
+        "48@1x": "icons/item02-48@1x.png",
+        "48@2x": "icons/item02-48@2x.png",
+        "56@1x": "icons/item02-56@1x.png",
+        "56@2x": "icons/item02-56@2x.png",
+        "64@1x": "icons/item02-64@1x.png",
+        "64@2x": "icons/item02-64@2x.png",
+        "80@1x": "icons/item02-80@1x.png",
+        "80@2x": "icons/item02-80@2x.png"
+      }
+    },
+    {
+      "id": "item03",
+      "file": "Ekran görüntüsü 2026-11-30 101500.png",
+      "virtual": null,
+      "name": "Ekran görüntüsü 2026-11-30 101500.png",
+      "isDirectory": false,
+      "kind": "Images",
+      "category": null,
+      "modified": "2026-12-02T12:21:00",
+      "created": "2026-12-03T08:37:43",
+      "size": 9294,
+      "icons": {
+        "48@1x": "icons/item03-48@1x.png",
+        "48@2x": "icons/item03-48@2x.png",
+        "56@1x": "icons/item03-56@1x.png",
+        "56@2x": "icons/item03-56@2x.png",
+        "64@1x": "icons/item03-64@1x.png",
+        "64@2x": "icons/item03-64@2x.png",
+        "80@1x": "icons/item03-80@1x.png",
+        "80@2x": "icons/item03-80@2x.png"
+      }
+    },
+    {
+      "id": "item04",
+      "file": "Eski fotoğraflar.7z",
+      "virtual": null,
+      "name": "Eski fotoğraflar.7z",
+      "isDirectory": false,
+      "kind": "Archives",
+      "category": null,
+      "modified": "2026-12-02T05:08:00",
+      "created": "2026-12-03T08:37:43",
+      "size": 0,
+      "icons": {
+        "48@1x": "icons/item04-48@1x.png",
+        "48@2x": "icons/item04-48@2x.png",
+        "56@1x": "icons/item04-56@1x.png",
+        "56@2x": "icons/item04-56@2x.png",
+        "64@1x": "icons/item04-64@1x.png",
+        "64@2x": "icons/item04-64@2x.png",
+        "80@1x": "icons/item04-80@1x.png",
+        "80@2x": "icons/item04-80@2x.png"
+      }
+    },
+    {
+      "id": "item05",
+      "file": "Fatura Kasım.pdf",
+      "virtual": null,
+      "name": "Fatura Kasım.pdf",
+      "isDirectory": false,
+      "kind": "Pdfs",
+      "category": null,
+      "modified": "2026-12-01T21:55:00",
+      "created": "2026-12-03T08:37:43",
+      "size": 0,
+      "icons": {
+        "48@1x": "icons/item05-48@1x.png",
+        "48@2x": "icons/item05-48@2x.png",
+        "56@1x": "icons/item05-56@1x.png",
+        "56@2x": "icons/item05-56@2x.png",
+        "64@1x": "icons/item05-64@1x.png",
+        "64@2x": "icons/item05-64@2x.png",
+        "80@1x": "icons/item05-80@1x.png",
+        "80@2x": "icons/item05-80@2x.png"
+      }
+    },
+    {
+      "id": "item06",
+      "file": "Fikirler.md",
+      "virtual": null,
+      "name": "Fikirler.md",
+      "isDirectory": false,
+      "kind": "Documents",
+      "category": null,
+      "modified": "2026-12-01T14:42:00",
+      "created": "2026-12-03T08:37:43",
+      "size": 0,
+      "icons": {
+        "48@1x": "icons/item06-48@1x.png",
+        "48@2x": "icons/item06-48@2x.png",
+        "56@1x": "icons/item06-56@1x.png",
+        "56@2x": "icons/item06-56@2x.png",
+        "64@1x": "icons/item06-64@1x.png",
+        "64@2x": "icons/item06-64@2x.png",
+        "80@1x": "icons/item06-80@1x.png",
+        "80@2x": "icons/item06-80@2x.png"
+      }
+    },
+    {
+      "id": "item07",
+      "file": "Fotoğraflar",
+      "virtual": null,
+      "name": "Fotoğraflar",
+      "isDirectory": true,
+      "kind": "Folders",
+      "category": null,
+      "modified": "2026-12-01T07:29:00",
+      "created": "2026-12-03T08:37:43",
+      "size": 0,
+      "icons": {
+        "48@1x": "icons/item07-48@1x.png",
+        "48@2x": "icons/item07-48@2x.png",
+        "56@1x": "icons/item07-56@1x.png",
+        "56@2x": "icons/item07-56@2x.png",
+        "64@1x": "icons/item07-64@1x.png",
+        "64@2x": "icons/item07-64@2x.png",
+        "80@1x": "icons/item07-80@1x.png",
+        "80@2x": "icons/item07-80@2x.png"
+      }
+    },
+    {
+      "id": "item08",
+      "file": "Gün batımı.jpg",
+      "virtual": null,
+      "name": "Gün batımı.jpg",
+      "isDirectory": false,
+      "kind": "Images",
+      "category": null,
+      "modified": "2026-12-01T00:16:00",
+      "created": "2026-12-03T08:37:43",
+      "size": 51078,
+      "icons": {
+        "48@1x": "icons/item08-48@1x.png",
+        "48@2x": "icons/item08-48@2x.png",
+        "56@1x": "icons/item08-56@1x.png",
+        "56@2x": "icons/item08-56@2x.png",
+        "64@1x": "icons/item08-64@1x.png",
+        "64@2x": "icons/item08-64@2x.png",
+        "80@1x": "icons/item08-80@1x.png",
+        "80@2x": "icons/item08-80@2x.png"
+      }
+    },
+    {
+      "id": "item09",
+      "file": "Kapadokya.jpg",
+      "virtual": null,
+      "name": "Kapadokya.jpg",
+      "isDirectory": false,
+      "kind": "Images",
+      "category": null,
+      "modified": "2026-11-30T17:03:00",
+      "created": "2026-12-03T08:37:43",
+      "size": 47971,
+      "icons": {
+        "48@1x": "icons/item09-48@1x.png",
+        "48@2x": "icons/item09-48@2x.png",
+        "56@1x": "icons/item09-56@1x.png",
+        "56@2x": "icons/item09-56@2x.png",
+        "64@1x": "icons/item09-64@1x.png",
+        "64@2x": "icons/item09-64@2x.png",
+        "80@1x": "icons/item09-80@1x.png",
+        "80@2x": "icons/item09-80@2x.png"
+      }
+    },
+    {
+      "id": "item10",
+      "file": "karakter.blend",
+      "virtual": null,
+      "name": "karakter.blend",
+      "isDirectory": false,
+      "kind": "Models3D",
+      "category": null,
+      "modified": "2026-11-25T21:35:00",
+      "created": "2026-12-03T08:37:43",
+      "size": 0,
+      "icons": {
+        "48@1x": "icons/item10-48@1x.png",
+        "48@2x": "icons/item10-48@2x.png",
+        "56@1x": "icons/item10-56@1x.png",
+        "56@2x": "icons/item10-56@2x.png",
+        "64@1x": "icons/item10-64@1x.png",
+        "64@2x": "icons/item10-64@2x.png",
+        "80@1x": "icons/item10-80@1x.png",
+        "80@2x": "icons/item10-80@2x.png"
+      }
+    },
+    {
+      "id": "item11",
+      "file": "kurulum-notu.ts",
+      "virtual": null,
+      "name": "kurulum-notu.ts",
+      "isDirectory": false,
+      "kind": "Code",
+      "category": null,
+      "modified": "2026-11-25T14:22:00",
+      "created": "2026-12-03T08:37:43",
+      "size": 0,
+      "icons": {
+        "48@1x": "icons/item11-48@1x.png",
+        "48@2x": "icons/item11-48@2x.png",
+        "56@1x": "icons/item11-56@1x.png",
+        "56@2x": "icons/item11-56@2x.png",
+        "64@1x": "icons/item11-64@1x.png",
+        "64@2x": "icons/item11-64@2x.png",
+        "80@1x": "icons/item11-80@1x.png",
+        "80@2x": "icons/item11-80@2x.png"
+      }
+    },
+    {
+      "id": "item12",
+      "file": "Lansman sunumu.pptx",
+      "virtual": null,
+      "name": "Lansman sunumu.pptx",
+      "isDirectory": false,
+      "kind": "Presentations",
+      "category": null,
+      "modified": "2026-11-30T09:50:00",
+      "created": "2026-12-03T08:37:43",
+      "size": 0,
+      "icons": {
+        "48@1x": "icons/item12-48@1x.png",
+        "48@2x": "icons/item12-48@2x.png",
+        "56@1x": "icons/item12-56@1x.png",
+        "56@2x": "icons/item12-56@2x.png",
+        "64@1x": "icons/item12-64@1x.png",
+        "64@2x": "icons/item12-64@2x.png",
+        "80@1x": "icons/item12-80@1x.png",
+        "80@2x": "icons/item12-80@2x.png"
+      }
+    },
+    {
+      "id": "item13",
+      "file": "Okuma listesi.txt",
+      "virtual": null,
+      "name": "Okuma listesi.txt",
+      "isDirectory": false,
+      "kind": "Documents",
+      "category": null,
+      "modified": "2026-11-30T02:37:00",
+      "created": "2026-12-03T08:37:43",
+      "size": 0,
+      "icons": {
+        "48@1x": "icons/item13-48@1x.png",
+        "48@2x": "icons/item13-48@2x.png",
+        "56@1x": "icons/item13-56@1x.png",
+        "56@2x": "icons/item13-56@2x.png",
+        "64@1x": "icons/item13-64@1x.png",
+        "64@2x": "icons/item13-64@2x.png",
+        "80@1x": "icons/item13-80@1x.png",
+        "80@2x": "icons/item13-80@2x.png"
+      }
+    },
+    {
+      "id": "item14",
+      "file": "Orman yürüyüşü.jpg",
+      "virtual": null,
+      "name": "Orman yürüyüşü.jpg",
+      "isDirectory": false,
+      "kind": "Images",
+      "category": null,
+      "modified": "2026-11-29T19:24:00",
+      "created": "2026-12-03T08:37:43",
+      "size": 49638,
+      "icons": {
+        "48@1x": "icons/item14-48@1x.png",
+        "48@2x": "icons/item14-48@2x.png",
+        "56@1x": "icons/item14-56@1x.png",
+        "56@2x": "icons/item14-56@2x.png",
+        "64@1x": "icons/item14-64@1x.png",
+        "64@2x": "icons/item14-64@2x.png",
+        "80@1x": "icons/item14-80@1x.png",
+        "80@2x": "icons/item14-80@2x.png"
+      }
+    },
+    {
+      "id": "item15",
+      "file": "parça.stl",
+      "virtual": null,
+      "name": "parça.stl",
+      "isDirectory": false,
+      "kind": "Models3D",
+      "category": null,
+      "modified": "2026-11-25T07:09:00",
+      "created": "2026-12-03T08:37:43",
+      "size": 0,
+      "icons": {
+        "48@1x": "icons/item15-48@1x.png",
+        "48@2x": "icons/item15-48@2x.png",
+        "56@1x": "icons/item15-56@1x.png",
+        "56@2x": "icons/item15-56@2x.png",
+        "64@1x": "icons/item15-64@1x.png",
+        "64@2x": "icons/item15-64@2x.png",
+        "80@1x": "icons/item15-80@1x.png",
+        "80@2x": "icons/item15-80@2x.png"
+      }
+    },
+    {
+      "id": "item16",
+      "file": "Podcast bölüm 12.mp3",
+      "virtual": null,
+      "name": "Podcast bölüm 12.mp3",
+      "isDirectory": false,
+      "kind": "Music",
+      "category": null,
+      "modified": "2026-11-29T12:11:00",
+      "created": "2026-12-03T08:37:43",
+      "size": 0,
+      "icons": {
+        "48@1x": "icons/item16-48@1x.png",
+        "48@2x": "icons/item16-48@2x.png",
+        "56@1x": "icons/item16-56@1x.png",
+        "56@2x": "icons/item16-56@2x.png",
+        "64@1x": "icons/item16-64@1x.png",
+        "64@2x": "icons/item16-64@2x.png",
+        "80@1x": "icons/item16-80@1x.png",
+        "80@2x": "icons/item16-80@2x.png"
+      }
+    },
+    {
+      "id": "item17",
+      "file": "Proje raporu.pdf",
+      "virtual": null,
+      "name": "Proje raporu.pdf",
+      "isDirectory": false,
+      "kind": "Pdfs",
+      "category": null,
+      "modified": "2026-11-29T04:58:00",
+      "created": "2026-12-03T08:37:43",
+      "size": 0,
+      "icons": {
+        "48@1x": "icons/item17-48@1x.png",
+        "48@2x": "icons/item17-48@2x.png",
+        "56@1x": "icons/item17-56@1x.png",
+        "56@2x": "icons/item17-56@2x.png",
+        "64@1x": "icons/item17-64@1x.png",
+        "64@2x": "icons/item17-64@2x.png",
+        "80@1x": "icons/item17-80@1x.png",
+        "80@2x": "icons/item17-80@2x.png"
+      }
+    },
+    {
+      "id": "item18",
+      "file": "Projeler",
+      "virtual": null,
+      "name": "Projeler",
+      "isDirectory": true,
+      "kind": "Folders",
+      "category": null,
+      "modified": "2026-11-28T21:45:00",
+      "created": "2026-12-03T08:37:43",
+      "size": 0,
+      "icons": {
+        "48@1x": "icons/item18-48@1x.png",
+        "48@2x": "icons/item18-48@2x.png",
+        "56@1x": "icons/item18-56@1x.png",
+        "56@2x": "icons/item18-56@2x.png",
+        "64@1x": "icons/item18-64@1x.png",
+        "64@2x": "icons/item18-64@2x.png",
+        "80@1x": "icons/item18-80@1x.png",
+        "80@2x": "icons/item18-80@2x.png"
+      }
+    },
+    {
+      "id": "item19",
+      "file": "Röportaj.mp4",
+      "virtual": null,
+      "name": "Röportaj.mp4",
+      "isDirectory": false,
+      "kind": "Videos",
+      "category": null,
+      "modified": "2026-11-28T14:32:00",
+      "created": "2026-12-03T08:37:43",
+      "size": 0,
+      "icons": {
+        "48@1x": "icons/item19-48@1x.png",
+        "48@2x": "icons/item19-48@2x.png",
+        "56@1x": "icons/item19-56@1x.png",
+        "56@2x": "icons/item19-56@2x.png",
+        "64@1x": "icons/item19-64@1x.png",
+        "64@2x": "icons/item19-64@2x.png",
+        "80@1x": "icons/item19-80@1x.png",
+        "80@2x": "icons/item19-80@2x.png"
+      }
+    },
+    {
+      "id": "item20",
+      "file": "Sabah şarkısı.mp3",
+      "virtual": null,
+      "name": "Sabah şarkısı.mp3",
+      "isDirectory": false,
+      "kind": "Music",
+      "category": null,
+      "modified": "2026-11-28T07:19:00",
+      "created": "2026-12-03T08:37:43",
+      "size": 0,
+      "icons": {
+        "48@1x": "icons/item20-48@1x.png",
+        "48@2x": "icons/item20-48@2x.png",
+        "56@1x": "icons/item20-56@1x.png",
+        "56@2x": "icons/item20-56@2x.png",
+        "64@1x": "icons/item20-64@1x.png",
+        "64@2x": "icons/item20-64@2x.png",
+        "80@1x": "icons/item20-80@1x.png",
+        "80@2x": "icons/item20-80@2x.png"
+      }
+    },
+    {
+      "id": "item21",
+      "file": "Satış özeti.xlsx",
+      "virtual": null,
+      "name": "Satış özeti.xlsx",
+      "isDirectory": false,
+      "kind": "Spreadsheets",
+      "category": null,
+      "modified": "2026-11-28T00:06:00",
+      "created": "2026-12-03T08:37:43",
+      "size": 0,
+      "icons": {
+        "48@1x": "icons/item21-48@1x.png",
+        "48@2x": "icons/item21-48@2x.png",
+        "56@1x": "icons/item21-56@1x.png",
+        "56@2x": "icons/item21-56@2x.png",
+        "64@1x": "icons/item21-64@1x.png",
+        "64@2x": "icons/item21-64@2x.png",
+        "80@1x": "icons/item21-80@1x.png",
+        "80@2x": "icons/item21-80@2x.png"
+      }
+    },
+    {
+      "id": "item22",
+      "file": "Sözleşme taslağı.docx",
+      "virtual": null,
+      "name": "Sözleşme taslağı.docx",
+      "isDirectory": false,
+      "kind": "Word",
+      "category": null,
+      "modified": "2026-11-27T16:53:00",
+      "created": "2026-12-03T08:37:43",
+      "size": 0,
+      "icons": {
+        "48@1x": "icons/item22-48@1x.png",
+        "48@2x": "icons/item22-48@2x.png",
+        "56@1x": "icons/item22-56@1x.png",
+        "56@2x": "icons/item22-56@2x.png",
+        "64@1x": "icons/item22-64@1x.png",
+        "64@2x": "icons/item22-64@2x.png",
+        "80@1x": "icons/item22-80@1x.png",
+        "80@2x": "icons/item22-80@2x.png"
+      }
+    },
+    {
+      "id": "item23",
+      "file": "Tanıtım klibi.mp4",
+      "virtual": null,
+      "name": "Tanıtım klibi.mp4",
+      "isDirectory": false,
+      "kind": "Videos",
+      "category": null,
+      "modified": "2026-11-27T09:40:00",
+      "created": "2026-12-03T08:37:43",
+      "size": 0,
+      "icons": {
+        "48@1x": "icons/item23-48@1x.png",
+        "48@2x": "icons/item23-48@2x.png",
+        "56@1x": "icons/item23-56@1x.png",
+        "56@2x": "icons/item23-56@2x.png",
+        "64@1x": "icons/item23-64@1x.png",
+        "64@2x": "icons/item23-64@2x.png",
+        "80@1x": "icons/item23-80@1x.png",
+        "80@2x": "icons/item23-80@2x.png"
+      }
+    },
+    {
+      "id": "item24",
+      "file": "Tatil 01.jpg",
+      "virtual": null,
+      "name": "Tatil 01.jpg",
+      "isDirectory": false,
+      "kind": "Images",
+      "category": null,
+      "modified": "2026-11-27T02:27:00",
+      "created": "2026-12-03T08:37:42",
+      "size": 51920,
+      "icons": {
+        "48@1x": "icons/item24-48@1x.png",
+        "48@2x": "icons/item24-48@2x.png",
+        "56@1x": "icons/item24-56@1x.png",
+        "56@2x": "icons/item24-56@2x.png",
+        "64@1x": "icons/item24-64@1x.png",
+        "64@2x": "icons/item24-64@2x.png",
+        "80@1x": "icons/item24-80@1x.png",
+        "80@2x": "icons/item24-80@2x.png"
+      }
+    },
+    {
+      "id": "item25",
+      "file": "Tatil 02.jpg",
+      "virtual": null,
+      "name": "Tatil 02.jpg",
+      "isDirectory": false,
+      "kind": "Images",
+      "category": null,
+      "modified": "2026-11-26T19:14:00",
+      "created": "2026-12-03T08:37:43",
+      "size": 51050,
+      "icons": {
+        "48@1x": "icons/item25-48@1x.png",
+        "48@2x": "icons/item25-48@2x.png",
+        "56@1x": "icons/item25-56@1x.png",
+        "56@2x": "icons/item25-56@2x.png",
+        "64@1x": "icons/item25-64@1x.png",
+        "64@2x": "icons/item25-64@2x.png",
+        "80@1x": "icons/item25-80@1x.png",
+        "80@2x": "icons/item25-80@2x.png"
+      }
+    },
+    {
+      "id": "item26",
+      "file": "Toplantı notları.docx",
+      "virtual": null,
+      "name": "Toplantı notları.docx",
+      "isDirectory": false,
+      "kind": "Word",
+      "category": null,
+      "modified": "2026-11-26T12:01:00",
+      "created": "2026-12-03T08:37:43",
+      "size": 0,
+      "icons": {
+        "48@1x": "icons/item26-48@1x.png",
+        "48@2x": "icons/item26-48@2x.png",
+        "56@1x": "icons/item26-56@1x.png",
+        "56@2x": "icons/item26-56@2x.png",
+        "64@1x": "icons/item26-64@1x.png",
+        "64@2x": "icons/item26-64@2x.png",
+        "80@1x": "icons/item26-80@1x.png",
+        "80@2x": "icons/item26-80@2x.png"
+      }
+    },
+    {
+      "id": "item27",
+      "file": "veri.json",
+      "virtual": null,
+      "name": "veri.json",
+      "isDirectory": false,
+      "kind": "Code",
+      "category": null,
+      "modified": "2026-11-24T23:56:00",
+      "created": "2026-12-03T08:37:43",
+      "size": 0,
+      "icons": {
+        "48@1x": "icons/item27-48@1x.png",
+        "48@2x": "icons/item27-48@2x.png",
+        "56@1x": "icons/item27-56@1x.png",
+        "56@2x": "icons/item27-56@2x.png",
+        "64@1x": "icons/item27-64@1x.png",
+        "64@2x": "icons/item27-64@2x.png",
+        "80@1x": "icons/item27-80@1x.png",
+        "80@2x": "icons/item27-80@2x.png"
+      }
+    },
+    {
+      "id": "item28",
+      "file": "Yedek arşiv.zip",
+      "virtual": null,
+      "name": "Yedek arşiv.zip",
+      "isDirectory": false,
+      "kind": "Archives",
+      "category": null,
+      "modified": "2026-11-26T04:48:00",
+      "created": "2026-12-03T08:37:43",
+      "size": 0,
+      "icons": {
+        "48@1x": "icons/item28-48@1x.png",
+        "48@2x": "icons/item28-48@2x.png",
+        "56@1x": "icons/item28-56@1x.png",
+        "56@2x": "icons/item28-56@2x.png",
+        "64@1x": "icons/item28-64@1x.png",
+        "64@2x": "icons/item28-64@2x.png",
+        "80@1x": "icons/item28-80@1x.png",
+        "80@2x": "icons/item28-80@2x.png"
+      }
+    },
+    {
+      "id": "item29",
+      "file": "İndirilenler arşivi",
+      "virtual": null,
+      "name": "İndirilenler arşivi",
+      "isDirectory": true,
+      "kind": "Folders",
+      "category": null,
+      "modified": "2026-11-24T16:43:00",
+      "created": "2026-12-03T08:37:43",
+      "size": 0,
+      "icons": {
+        "48@1x": "icons/item29-48@1x.png",
+        "48@2x": "icons/item29-48@2x.png",
+        "56@1x": "icons/item29-56@1x.png",
+        "56@2x": "icons/item29-56@2x.png",
+        "64@1x": "icons/item29-64@1x.png",
+        "64@2x": "icons/item29-64@2x.png",
+        "80@1x": "icons/item29-80@1x.png",
+        "80@2x": "icons/item29-80@2x.png"
+      }
+    },
+    {
+      "id": "item30",
+      "file": null,
+      "virtual": "::{20D04FE0-3AEA-1069-A2D8-08002B30309D}",
+      "name": "Bu bilgisayar",
+      "isDirectory": true,
+      "kind": "System",
+      "category": null,
+      "modified": "0001-01-01T00:00:00",
+      "created": "0001-01-01T00:00:00",
+      "size": 0,
+      "icons": {
+        "48@1x": "icons/item30-48@1x.png",
+        "48@2x": "icons/item30-48@2x.png",
+        "56@1x": "icons/item30-56@1x.png",
+        "56@2x": "icons/item30-56@2x.png",
+        "64@1x": "icons/item30-64@1x.png",
+        "64@2x": "icons/item30-64@2x.png",
+        "80@1x": "icons/item30-80@1x.png",
+        "80@2x": "icons/item30-80@2x.png"
+      }
+    },
+    {
+      "id": "item31",
+      "file": null,
+      "virtual": "::{F02C1A0D-BE21-4350-88B0-7367FC96EF3C}",
+      "name": "Ağ",
+      "isDirectory": true,
+      "kind": "System",
+      "category": null,
+      "modified": "0001-01-01T00:00:00",
+      "created": "0001-01-01T00:00:00",
+      "size": 0,
+      "icons": {
+        "48@1x": "icons/item31-48@1x.png",
+        "48@2x": "icons/item31-48@2x.png",
+        "56@1x": "icons/item31-56@1x.png",
+        "56@2x": "icons/item31-56@2x.png",
+        "64@1x": "icons/item31-64@1x.png",
+        "64@2x": "icons/item31-64@2x.png",
+        "80@1x": "icons/item31-80@1x.png",
+        "80@2x": "icons/item31-80@2x.png"
+      }
+    },
+    {
+      "id": "item32",
+      "file": null,
+      "virtual": "::{645FF040-5081-101B-9F08-00AA002F954E}",
+      "name": "Geri Dönüşüm Kutusu",
+      "isDirectory": true,
+      "kind": "System",
+      "category": null,
+      "modified": "0001-01-01T00:00:06",
+      "created": "0001-01-01T00:00:00",
+      "size": 0,
+      "icons": {
+        "48@1x": "icons/item32-48@1x.png",
+        "48@2x": "icons/item32-48@2x.png",
+        "56@1x": "icons/item32-56@1x.png",
+        "56@2x": "icons/item32-56@2x.png",
+        "64@1x": "icons/item32-64@1x.png",
+        "64@2x": "icons/item32-64@2x.png",
+        "80@1x": "icons/item32-80@1x.png",
+        "80@2x": "icons/item32-80@2x.png"
+      }
+    },
+    {
+      "id": "item33",
+      "file": null,
+      "virtual": "::{5399E694-6CE5-4D6C-8FCE-1D8870FDCBA0}",
+      "name": "Denetim Masası",
+      "isDirectory": true,
+      "kind": "System",
+      "category": null,
+      "modified": "0001-01-01T00:00:00",
+      "created": "0001-01-01T00:00:00",
+      "size": 0,
+      "icons": {
+        "48@1x": "icons/item33-48@1x.png",
+        "48@2x": "icons/item33-48@2x.png",
+        "56@1x": "icons/item33-56@1x.png",
+        "56@2x": "icons/item33-56@2x.png",
+        "64@1x": "icons/item33-64@1x.png",
+        "64@2x": "icons/item33-64@2x.png",
+        "80@1x": "icons/item33-80@1x.png",
+        "80@2x": "icons/item33-80@2x.png"
+      }
+    }
+  ],
+  "stacks": {
+    "System": {
+      "glyph": "",
+      "color": "#0EA5E9",
+      "order": 0
+    },
+    "Folders": {
+      "glyph": "",
+      "color": "#3B82F6",
+      "order": 1
+    },
+    "Shortcuts": {
+      "glyph": "",
+      "color": "#14B8A6",
+      "order": 8
+    },
+    "Apps": {
+      "glyph": "",
+      "color": "#6366F1",
+      "order": 9
+    },
+    "Games": {
+      "glyph": "",
+      "color": "#84CC16",
+      "order": 2
+    },
+    "Communication": {
+      "glyph": "",
+      "color": "#2563EB",
+      "order": 3
+    },
+    "MediaApps": {
+      "glyph": "",
+      "color": "#DB2777",
+      "order": 4
+    },
+    "Browsers": {
+      "glyph": "",
+      "color": "#0891B2",
+      "order": 5
+    },
+    "CreativeApps": {
+      "glyph": "",
+      "color": "#9333EA",
+      "order": 6
+    },
+    "Utilities": {
+      "glyph": "",
+      "color": "#475569",
+      "order": 7
+    },
+    "Images": {
+      "glyph": "",
+      "color": "#22C55E",
+      "order": 10
+    },
+    "Pdfs": {
+      "glyph": "",
+      "color": "#E5252A",
+      "order": 14
+    },
+    "Word": {
+      "glyph": "",
+      "color": "#2B579A",
+      "order": 11
+    },
+    "Documents": {
+      "glyph": "",
+      "color": "#64748B",
+      "order": 15
+    },
+    "Spreadsheets": {
+      "glyph": "",
+      "color": "#217346",
+      "order": 12
+    },
+    "Presentations": {
+      "glyph": "",
+      "color": "#D24726",
+      "order": 13
+    },
+    "Videos": {
+      "glyph": "",
+      "color": "#A855F7",
+      "order": 16
+    },
+    "Music": {
+      "glyph": "",
+      "color": "#EC4899",
+      "order": 17
+    },
+    "Models3D": {
+      "glyph": "",
+      "color": "#F97316",
+      "order": 18
+    },
+    "Archives": {
+      "glyph": "",
+      "color": "#A16207",
+      "order": 19
+    },
+    "Code": {
+      "glyph": "",
+      "color": "#64748B",
+      "order": 20
+    },
+    "Other": {
+      "glyph": "",
+      "color": "#6B7280",
+      "order": 21
+    },
+    "Today": {
+      "glyph": "",
+      "color": "#3B82F6",
+      "order": 0
+    },
+    "Yesterday": {
+      "glyph": "",
+      "color": "#6366F1",
+      "order": 1
+    },
+    "Previous7Days": {
+      "glyph": "",
+      "color": "#8B5CF6",
+      "order": 2
+    },
+    "Previous30Days": {
+      "glyph": "",
+      "color": "#A855F7",
+      "order": 3
+    },
+    "ThisYear": {
+      "glyph": "",
+      "color": "#64748B",
+      "order": 4
+    },
+    "Older": {
+      "glyph": "",
+      "color": "#6B7280",
+      "order": 5
+    }
+  }
+}

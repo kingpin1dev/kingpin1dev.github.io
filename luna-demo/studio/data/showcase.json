@@ -1,0 +1,4910 @@
+{
+  "source": "Fictional rich desktop; authentic Windows exports, Valve Steam artwork, Apple artwork, Kingpindev branding.",
+  "genericExtensions": [
+    ".7z",
+    ".blend",
+    ".docx",
+    ".json",
+    ".md",
+    ".pdf",
+    ".pptx",
+    ".stl",
+    ".ts",
+    ".txt",
+    ".xlsx"
+  ],
+  "items": [
+    {
+      "id": "item30",
+      "file": null,
+      "virtual": "::{20D04FE0-3AEA-1069-A2D8-08002B30309D}",
+      "name": "Bu bilgisayar",
+      "isDirectory": true,
+      "kind": "System",
+      "category": null,
+      "modified": "0001-01-01T00:00:00",
+      "created": "0001-01-01T00:00:00",
+      "size": 0,
+      "icons": {
+        "48@1x": "icons/item30-48@1x.png",
+        "48@2x": "icons/item30-48@2x.png",
+        "56@1x": "icons/item30-56@1x.png",
+        "56@2x": "icons/item30-56@2x.png",
+        "64@1x": "icons/item30-64@1x.png",
+        "64@2x": "icons/item30-64@2x.png",
+        "80@1x": "icons/item30-80@1x.png",
+        "80@2x": "icons/item30-80@2x.png"
+      }
+    },
+    {
+      "id": "item31",
+      "file": null,
+      "virtual": "::{F02C1A0D-BE21-4350-88B0-7367FC96EF3C}",
+      "name": "Ağ",
+      "isDirectory": true,
+      "kind": "System",
+      "category": null,
+      "modified": "0001-01-01T00:00:00",
+      "created": "0001-01-01T00:00:00",
+      "size": 0,
+      "icons": {
+        "48@1x": "icons/item31-48@1x.png",
+        "48@2x": "icons/item31-48@2x.png",
+        "56@1x": "icons/item31-56@1x.png",
+        "56@2x": "icons/item31-56@2x.png",
+        "64@1x": "icons/item31-64@1x.png",
+        "64@2x": "icons/item31-64@2x.png",
+        "80@1x": "icons/item31-80@1x.png",
+        "80@2x": "icons/item31-80@2x.png"
+      }
+    },
+    {
+      "id": "item32",
+      "file": null,
+      "virtual": "::{645FF040-5081-101B-9F08-00AA002F954E}",
+      "name": "Geri Dönüşüm Kutusu",
+      "isDirectory": true,
+      "kind": "System",
+      "category": null,
+      "modified": "0001-01-01T00:00:06",
+      "created": "0001-01-01T00:00:00",
+      "size": 0,
+      "icons": {
+        "48@1x": "icons/item32-48@1x.png",
+        "48@2x": "icons/item32-48@2x.png",
+        "56@1x": "icons/item32-56@1x.png",
+        "56@2x": "icons/item32-56@2x.png",
+        "64@1x": "icons/item32-64@1x.png",
+        "64@2x": "icons/item32-64@2x.png",
+        "80@1x": "icons/item32-80@1x.png",
+        "80@2x": "icons/item32-80@2x.png"
+      }
+    },
+    {
+      "id": "item33",
+      "file": null,
+      "virtual": "::{5399E694-6CE5-4D6C-8FCE-1D8870FDCBA0}",
+      "name": "Denetim Masası",
+      "isDirectory": true,
+      "kind": "System",
+      "category": null,
+      "modified": "0001-01-01T00:00:00",
+      "created": "0001-01-01T00:00:00",
+      "size": 0,
+      "icons": {
+        "48@1x": "icons/item33-48@1x.png",
+        "48@2x": "icons/item33-48@2x.png",
+        "56@1x": "icons/item33-56@1x.png",
+        "56@2x": "icons/item33-56@2x.png",
+        "64@1x": "icons/item33-64@1x.png",
+        "64@2x": "icons/item33-64@2x.png",
+        "80@1x": "icons/item33-80@1x.png",
+        "80@2x": "icons/item33-80@2x.png"
+      }
+    },
+    {
+      "id": "live004",
+      "file": "Projects",
+      "name": "Projects",
+      "virtual": null,
+      "kind": "Folders",
+      "category": null,
+      "isDirectory": true,
+      "size": 0,
+      "modified": "2026-12-02T12:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-folders.png",
+        "80@2x": "showcase/file-folders.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live005",
+      "file": "Downloads",
+      "name": "Downloads",
+      "virtual": null,
+      "kind": "Folders",
+      "category": null,
+      "isDirectory": true,
+      "size": 0,
+      "modified": "2026-12-01T13:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-folders.png",
+        "80@2x": "showcase/file-folders.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live006",
+      "file": "Screenshots",
+      "name": "Screenshots",
+      "virtual": null,
+      "kind": "Folders",
+      "category": null,
+      "isDirectory": true,
+      "size": 0,
+      "modified": "2026-12-03T14:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-folders.png",
+        "80@2x": "showcase/file-folders.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live007",
+      "file": "Game clips",
+      "name": "Game clips",
+      "virtual": null,
+      "kind": "Folders",
+      "category": null,
+      "isDirectory": true,
+      "size": 0,
+      "modified": "2026-12-02T15:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-folders.png",
+        "80@2x": "showcase/file-folders.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live008",
+      "file": "Design resources",
+      "name": "Design resources",
+      "virtual": null,
+      "kind": "Folders",
+      "category": null,
+      "isDirectory": true,
+      "size": 0,
+      "modified": "2026-12-01T16:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-folders.png",
+        "80@2x": "showcase/file-folders.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live009",
+      "file": "Work",
+      "name": "Work",
+      "virtual": null,
+      "kind": "Folders",
+      "category": null,
+      "isDirectory": true,
+      "size": 0,
+      "modified": "2026-12-03T17:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-folders.png",
+        "80@2x": "showcase/file-folders.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live010",
+      "file": "Backups",
+      "name": "Backups",
+      "virtual": null,
+      "kind": "Folders",
+      "category": null,
+      "isDirectory": true,
+      "size": 0,
+      "modified": "2026-12-02T18:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-folders.png",
+        "80@2x": "showcase/file-folders.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live011",
+      "file": "Wallpapers",
+      "name": "Wallpapers",
+      "virtual": null,
+      "kind": "Folders",
+      "category": null,
+      "isDirectory": true,
+      "size": 0,
+      "modified": "2026-12-01T19:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-folders.png",
+        "80@2x": "showcase/file-folders.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live012",
+      "file": "Music library",
+      "name": "Music library",
+      "virtual": null,
+      "kind": "Folders",
+      "category": null,
+      "isDirectory": true,
+      "size": 0,
+      "modified": "2026-12-03T08:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-folders.png",
+        "80@2x": "showcase/file-folders.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live013",
+      "file": "University",
+      "name": "University",
+      "virtual": null,
+      "kind": "Folders",
+      "category": null,
+      "isDirectory": true,
+      "size": 0,
+      "modified": "2026-12-02T09:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-folders.png",
+        "80@2x": "showcase/file-folders.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live014",
+      "file": "Receipts",
+      "name": "Receipts",
+      "virtual": null,
+      "kind": "Folders",
+      "category": null,
+      "isDirectory": true,
+      "size": 0,
+      "modified": "2026-12-01T10:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-folders.png",
+        "80@2x": "showcase/file-folders.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live015",
+      "file": "Shared files",
+      "name": "Shared files",
+      "virtual": null,
+      "kind": "Folders",
+      "category": null,
+      "isDirectory": true,
+      "size": 0,
+      "modified": "2026-12-03T11:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-folders.png",
+        "80@2x": "showcase/file-folders.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live016",
+      "file": "Coastline 01.jpg",
+      "name": "Coastline 01.jpg",
+      "virtual": null,
+      "kind": "Images",
+      "category": null,
+      "isDirectory": false,
+      "size": 115501,
+      "modified": "2026-12-02T12:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/photo-0.png",
+        "80@2x": "showcase/photo-0.png"
+      },
+      "preview": {
+        "type": "image",
+        "src": "showcase/photo-full-0.jpg"
+      },
+      "source": null
+    },
+    {
+      "id": "live017",
+      "file": "Mountain trail 01.jpg",
+      "name": "Mountain trail 01.jpg",
+      "virtual": null,
+      "kind": "Images",
+      "category": null,
+      "isDirectory": false,
+      "size": 122675,
+      "modified": "2026-12-01T13:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/photo-1.png",
+        "80@2x": "showcase/photo-1.png"
+      },
+      "preview": {
+        "type": "image",
+        "src": "showcase/photo-full-1.jpg"
+      },
+      "source": null
+    },
+    {
+      "id": "live018",
+      "file": "Weekend hike 01.jpg",
+      "name": "Weekend hike 01.jpg",
+      "virtual": null,
+      "kind": "Images",
+      "category": null,
+      "isDirectory": false,
+      "size": 96044,
+      "modified": "2026-12-03T14:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/photo-2.png",
+        "80@2x": "showcase/photo-2.png"
+      },
+      "preview": {
+        "type": "image",
+        "src": "showcase/photo-full-2.jpg"
+      },
+      "source": null
+    },
+    {
+      "id": "live019",
+      "file": "City lights 01.jpg",
+      "name": "City lights 01.jpg",
+      "virtual": null,
+      "kind": "Images",
+      "category": null,
+      "isDirectory": false,
+      "size": 67505,
+      "modified": "2026-12-02T15:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/photo-3.png",
+        "80@2x": "showcase/photo-3.png"
+      },
+      "preview": {
+        "type": "image",
+        "src": "showcase/photo-full-3.jpg"
+      },
+      "source": null
+    },
+    {
+      "id": "live020",
+      "file": "Lake house 01.jpg",
+      "name": "Lake house 01.jpg",
+      "virtual": null,
+      "kind": "Images",
+      "category": null,
+      "isDirectory": false,
+      "size": 151783,
+      "modified": "2026-12-01T16:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/photo-4.png",
+        "80@2x": "showcase/photo-4.png"
+      },
+      "preview": {
+        "type": "image",
+        "src": "showcase/photo-full-4.jpg"
+      },
+      "source": null
+    },
+    {
+      "id": "live021",
+      "file": "Road trip 01.jpg",
+      "name": "Road trip 01.jpg",
+      "virtual": null,
+      "kind": "Images",
+      "category": null,
+      "isDirectory": false,
+      "size": 104855,
+      "modified": "2026-12-03T17:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/photo-5.png",
+        "80@2x": "showcase/photo-5.png"
+      },
+      "preview": {
+        "type": "image",
+        "src": "showcase/photo-full-5.jpg"
+      },
+      "source": null
+    },
+    {
+      "id": "live022",
+      "file": "Summer evening 01.jpg",
+      "name": "Summer evening 01.jpg",
+      "virtual": null,
+      "kind": "Images",
+      "category": null,
+      "isDirectory": false,
+      "size": 40898,
+      "modified": "2026-12-02T18:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/photo-6.png",
+        "80@2x": "showcase/photo-6.png"
+      },
+      "preview": {
+        "type": "image",
+        "src": "showcase/photo-full-6.jpg"
+      },
+      "source": null
+    },
+    {
+      "id": "live023",
+      "file": "Coastline 02.jpg",
+      "name": "Coastline 02.jpg",
+      "virtual": null,
+      "kind": "Images",
+      "category": null,
+      "isDirectory": false,
+      "size": 59728,
+      "modified": "2026-12-01T19:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/photo-7.png",
+        "80@2x": "showcase/photo-7.png"
+      },
+      "preview": {
+        "type": "image",
+        "src": "showcase/photo-full-7.jpg"
+      },
+      "source": null
+    },
+    {
+      "id": "live024",
+      "file": "Mountain trail 02.jpg",
+      "name": "Mountain trail 02.jpg",
+      "virtual": null,
+      "kind": "Images",
+      "category": null,
+      "isDirectory": false,
+      "size": 115501,
+      "modified": "2026-12-03T08:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/photo-8.png",
+        "80@2x": "showcase/photo-8.png"
+      },
+      "preview": {
+        "type": "image",
+        "src": "showcase/photo-full-8.jpg"
+      },
+      "source": null
+    },
+    {
+      "id": "live025",
+      "file": "Weekend hike 02.jpg",
+      "name": "Weekend hike 02.jpg",
+      "virtual": null,
+      "kind": "Images",
+      "category": null,
+      "isDirectory": false,
+      "size": 122675,
+      "modified": "2026-12-02T09:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/photo-9.png",
+        "80@2x": "showcase/photo-9.png"
+      },
+      "preview": {
+        "type": "image",
+        "src": "showcase/photo-full-9.jpg"
+      },
+      "source": null
+    },
+    {
+      "id": "live026",
+      "file": "City lights 02.jpg",
+      "name": "City lights 02.jpg",
+      "virtual": null,
+      "kind": "Images",
+      "category": null,
+      "isDirectory": false,
+      "size": 96044,
+      "modified": "2026-12-01T10:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/photo-10.png",
+        "80@2x": "showcase/photo-10.png"
+      },
+      "preview": {
+        "type": "image",
+        "src": "showcase/photo-full-10.jpg"
+      },
+      "source": null
+    },
+    {
+      "id": "live027",
+      "file": "Lake house 02.jpg",
+      "name": "Lake house 02.jpg",
+      "virtual": null,
+      "kind": "Images",
+      "category": null,
+      "isDirectory": false,
+      "size": 67505,
+      "modified": "2026-12-03T11:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/photo-11.png",
+        "80@2x": "showcase/photo-11.png"
+      },
+      "preview": {
+        "type": "image",
+        "src": "showcase/photo-full-11.jpg"
+      },
+      "source": null
+    },
+    {
+      "id": "live028",
+      "file": "Road trip 02.jpg",
+      "name": "Road trip 02.jpg",
+      "virtual": null,
+      "kind": "Images",
+      "category": null,
+      "isDirectory": false,
+      "size": 151783,
+      "modified": "2026-12-02T12:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/photo-12.png",
+        "80@2x": "showcase/photo-12.png"
+      },
+      "preview": {
+        "type": "image",
+        "src": "showcase/photo-full-12.jpg"
+      },
+      "source": null
+    },
+    {
+      "id": "live029",
+      "file": "Summer evening 02.jpg",
+      "name": "Summer evening 02.jpg",
+      "virtual": null,
+      "kind": "Images",
+      "category": null,
+      "isDirectory": false,
+      "size": 104855,
+      "modified": "2026-12-01T13:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/photo-13.png",
+        "80@2x": "showcase/photo-13.png"
+      },
+      "preview": {
+        "type": "image",
+        "src": "showcase/photo-full-13.jpg"
+      },
+      "source": null
+    },
+    {
+      "id": "live030",
+      "file": "Coastline 03.jpg",
+      "name": "Coastline 03.jpg",
+      "virtual": null,
+      "kind": "Images",
+      "category": null,
+      "isDirectory": false,
+      "size": 40898,
+      "modified": "2026-12-03T14:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/photo-14.png",
+        "80@2x": "showcase/photo-14.png"
+      },
+      "preview": {
+        "type": "image",
+        "src": "showcase/photo-full-14.jpg"
+      },
+      "source": null
+    },
+    {
+      "id": "live031",
+      "file": "Mountain trail 03.jpg",
+      "name": "Mountain trail 03.jpg",
+      "virtual": null,
+      "kind": "Images",
+      "category": null,
+      "isDirectory": false,
+      "size": 59728,
+      "modified": "2026-12-02T15:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/photo-15.png",
+        "80@2x": "showcase/photo-15.png"
+      },
+      "preview": {
+        "type": "image",
+        "src": "showcase/photo-full-15.jpg"
+      },
+      "source": null
+    },
+    {
+      "id": "live032",
+      "file": "Weekend hike 03.jpg",
+      "name": "Weekend hike 03.jpg",
+      "virtual": null,
+      "kind": "Images",
+      "category": null,
+      "isDirectory": false,
+      "size": 115501,
+      "modified": "2026-12-01T16:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/photo-16.png",
+        "80@2x": "showcase/photo-16.png"
+      },
+      "preview": {
+        "type": "image",
+        "src": "showcase/photo-full-16.jpg"
+      },
+      "source": null
+    },
+    {
+      "id": "live033",
+      "file": "City lights 03.jpg",
+      "name": "City lights 03.jpg",
+      "virtual": null,
+      "kind": "Images",
+      "category": null,
+      "isDirectory": false,
+      "size": 122675,
+      "modified": "2026-12-03T17:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/photo-17.png",
+        "80@2x": "showcase/photo-17.png"
+      },
+      "preview": {
+        "type": "image",
+        "src": "showcase/photo-full-17.jpg"
+      },
+      "source": null
+    },
+    {
+      "id": "live034",
+      "file": "Lake house 03.jpg",
+      "name": "Lake house 03.jpg",
+      "virtual": null,
+      "kind": "Images",
+      "category": null,
+      "isDirectory": false,
+      "size": 96044,
+      "modified": "2026-12-02T18:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/photo-18.png",
+        "80@2x": "showcase/photo-18.png"
+      },
+      "preview": {
+        "type": "image",
+        "src": "showcase/photo-full-18.jpg"
+      },
+      "source": null
+    },
+    {
+      "id": "live035",
+      "file": "Road trip 03.jpg",
+      "name": "Road trip 03.jpg",
+      "virtual": null,
+      "kind": "Images",
+      "category": null,
+      "isDirectory": false,
+      "size": 67505,
+      "modified": "2026-12-01T19:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/photo-19.png",
+        "80@2x": "showcase/photo-19.png"
+      },
+      "preview": {
+        "type": "image",
+        "src": "showcase/photo-full-19.jpg"
+      },
+      "source": null
+    },
+    {
+      "id": "live036",
+      "file": "Summer evening 03.jpg",
+      "name": "Summer evening 03.jpg",
+      "virtual": null,
+      "kind": "Images",
+      "category": null,
+      "isDirectory": false,
+      "size": 151783,
+      "modified": "2026-12-03T08:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/photo-20.png",
+        "80@2x": "showcase/photo-20.png"
+      },
+      "preview": {
+        "type": "image",
+        "src": "showcase/photo-full-20.jpg"
+      },
+      "source": null
+    },
+    {
+      "id": "live037",
+      "file": "Coastline 04.jpg",
+      "name": "Coastline 04.jpg",
+      "virtual": null,
+      "kind": "Images",
+      "category": null,
+      "isDirectory": false,
+      "size": 104855,
+      "modified": "2026-12-02T09:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/photo-21.png",
+        "80@2x": "showcase/photo-21.png"
+      },
+      "preview": {
+        "type": "image",
+        "src": "showcase/photo-full-21.jpg"
+      },
+      "source": null
+    },
+    {
+      "id": "live038",
+      "file": "Mountain trail 04.jpg",
+      "name": "Mountain trail 04.jpg",
+      "virtual": null,
+      "kind": "Images",
+      "category": null,
+      "isDirectory": false,
+      "size": 40898,
+      "modified": "2026-12-01T10:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/photo-22.png",
+        "80@2x": "showcase/photo-22.png"
+      },
+      "preview": {
+        "type": "image",
+        "src": "showcase/photo-full-22.jpg"
+      },
+      "source": null
+    },
+    {
+      "id": "live039",
+      "file": "Weekend hike 04.jpg",
+      "name": "Weekend hike 04.jpg",
+      "virtual": null,
+      "kind": "Images",
+      "category": null,
+      "isDirectory": false,
+      "size": 59728,
+      "modified": "2026-12-03T11:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/photo-23.png",
+        "80@2x": "showcase/photo-23.png"
+      },
+      "preview": {
+        "type": "image",
+        "src": "showcase/photo-full-23.jpg"
+      },
+      "source": null
+    },
+    {
+      "id": "live040",
+      "file": "City lights 04.jpg",
+      "name": "City lights 04.jpg",
+      "virtual": null,
+      "kind": "Images",
+      "category": null,
+      "isDirectory": false,
+      "size": 115501,
+      "modified": "2026-12-02T12:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/photo-24.png",
+        "80@2x": "showcase/photo-24.png"
+      },
+      "preview": {
+        "type": "image",
+        "src": "showcase/photo-full-24.jpg"
+      },
+      "source": null
+    },
+    {
+      "id": "live041",
+      "file": "Lake house 04.jpg",
+      "name": "Lake house 04.jpg",
+      "virtual": null,
+      "kind": "Images",
+      "category": null,
+      "isDirectory": false,
+      "size": 122675,
+      "modified": "2026-12-01T13:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/photo-25.png",
+        "80@2x": "showcase/photo-25.png"
+      },
+      "preview": {
+        "type": "image",
+        "src": "showcase/photo-full-25.jpg"
+      },
+      "source": null
+    },
+    {
+      "id": "live042",
+      "file": "Road trip 04.jpg",
+      "name": "Road trip 04.jpg",
+      "virtual": null,
+      "kind": "Images",
+      "category": null,
+      "isDirectory": false,
+      "size": 96044,
+      "modified": "2026-12-03T14:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/photo-26.png",
+        "80@2x": "showcase/photo-26.png"
+      },
+      "preview": {
+        "type": "image",
+        "src": "showcase/photo-full-26.jpg"
+      },
+      "source": null
+    },
+    {
+      "id": "live043",
+      "file": "Summer evening 04.jpg",
+      "name": "Summer evening 04.jpg",
+      "virtual": null,
+      "kind": "Images",
+      "category": null,
+      "isDirectory": false,
+      "size": 67505,
+      "modified": "2026-12-02T15:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/photo-27.png",
+        "80@2x": "showcase/photo-27.png"
+      },
+      "preview": {
+        "type": "image",
+        "src": "showcase/photo-full-27.jpg"
+      },
+      "source": null
+    },
+    {
+      "id": "live044",
+      "file": "Project brief 01.docx",
+      "name": "Project brief 01.docx",
+      "virtual": null,
+      "kind": "Word",
+      "category": null,
+      "isDirectory": false,
+      "size": 872145,
+      "modified": "2026-12-01T16:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-word.svg",
+        "80@2x": "showcase/file-word.svg"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live045",
+      "file": "Meeting notes 01.docx",
+      "name": "Meeting notes 01.docx",
+      "virtual": null,
+      "kind": "Word",
+      "category": null,
+      "isDirectory": false,
+      "size": 891526,
+      "modified": "2026-12-03T17:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-word.svg",
+        "80@2x": "showcase/file-word.svg"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live046",
+      "file": "Travel itinerary 01.docx",
+      "name": "Travel itinerary 01.docx",
+      "virtual": null,
+      "kind": "Word",
+      "category": null,
+      "isDirectory": false,
+      "size": 910907,
+      "modified": "2026-12-02T18:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-word.svg",
+        "80@2x": "showcase/file-word.svg"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live047",
+      "file": "Product requirements 01.docx",
+      "name": "Product requirements 01.docx",
+      "virtual": null,
+      "kind": "Word",
+      "category": null,
+      "isDirectory": false,
+      "size": 930288,
+      "modified": "2026-12-01T19:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-word.svg",
+        "80@2x": "showcase/file-word.svg"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live048",
+      "file": "Project brief 02.docx",
+      "name": "Project brief 02.docx",
+      "virtual": null,
+      "kind": "Word",
+      "category": null,
+      "isDirectory": false,
+      "size": 949669,
+      "modified": "2026-12-03T08:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-word.svg",
+        "80@2x": "showcase/file-word.svg"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live049",
+      "file": "Meeting notes 02.docx",
+      "name": "Meeting notes 02.docx",
+      "virtual": null,
+      "kind": "Word",
+      "category": null,
+      "isDirectory": false,
+      "size": 969050,
+      "modified": "2026-12-02T09:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-word.svg",
+        "80@2x": "showcase/file-word.svg"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live050",
+      "file": "Travel itinerary 02.docx",
+      "name": "Travel itinerary 02.docx",
+      "virtual": null,
+      "kind": "Word",
+      "category": null,
+      "isDirectory": false,
+      "size": 988431,
+      "modified": "2026-12-01T10:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-word.svg",
+        "80@2x": "showcase/file-word.svg"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live051",
+      "file": "Product requirements 02.docx",
+      "name": "Product requirements 02.docx",
+      "virtual": null,
+      "kind": "Word",
+      "category": null,
+      "isDirectory": false,
+      "size": 1007812,
+      "modified": "2026-12-03T11:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-word.svg",
+        "80@2x": "showcase/file-word.svg"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live052",
+      "file": "Project brief 03.docx",
+      "name": "Project brief 03.docx",
+      "virtual": null,
+      "kind": "Word",
+      "category": null,
+      "isDirectory": false,
+      "size": 1027193,
+      "modified": "2026-12-02T12:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-word.svg",
+        "80@2x": "showcase/file-word.svg"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live053",
+      "file": "Meeting notes 03.docx",
+      "name": "Meeting notes 03.docx",
+      "virtual": null,
+      "kind": "Word",
+      "category": null,
+      "isDirectory": false,
+      "size": 1046574,
+      "modified": "2026-12-01T13:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-word.svg",
+        "80@2x": "showcase/file-word.svg"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live054",
+      "file": "Travel itinerary 03.docx",
+      "name": "Travel itinerary 03.docx",
+      "virtual": null,
+      "kind": "Word",
+      "category": null,
+      "isDirectory": false,
+      "size": 1065955,
+      "modified": "2026-12-03T14:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-word.svg",
+        "80@2x": "showcase/file-word.svg"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live055",
+      "file": "Product requirements 03.docx",
+      "name": "Product requirements 03.docx",
+      "virtual": null,
+      "kind": "Word",
+      "category": null,
+      "isDirectory": false,
+      "size": 1085336,
+      "modified": "2026-12-02T15:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-word.svg",
+        "80@2x": "showcase/file-word.svg"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live056",
+      "file": "Monthly budget 01.xlsx",
+      "name": "Monthly budget 01.xlsx",
+      "virtual": null,
+      "kind": "Spreadsheets",
+      "category": null,
+      "isDirectory": false,
+      "size": 1104717,
+      "modified": "2026-12-01T16:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-spreadsheets.svg",
+        "80@2x": "showcase/file-spreadsheets.svg"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live057",
+      "file": "Subscriptions 01.xlsx",
+      "name": "Subscriptions 01.xlsx",
+      "virtual": null,
+      "kind": "Spreadsheets",
+      "category": null,
+      "isDirectory": false,
+      "size": 1124098,
+      "modified": "2026-12-03T17:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-spreadsheets.svg",
+        "80@2x": "showcase/file-spreadsheets.svg"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live058",
+      "file": "Trip expenses 01.xlsx",
+      "name": "Trip expenses 01.xlsx",
+      "virtual": null,
+      "kind": "Spreadsheets",
+      "category": null,
+      "isDirectory": false,
+      "size": 1143479,
+      "modified": "2026-12-02T18:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-spreadsheets.svg",
+        "80@2x": "showcase/file-spreadsheets.svg"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live059",
+      "file": "Inventory 01.xlsx",
+      "name": "Inventory 01.xlsx",
+      "virtual": null,
+      "kind": "Spreadsheets",
+      "category": null,
+      "isDirectory": false,
+      "size": 1162860,
+      "modified": "2026-12-01T19:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-spreadsheets.svg",
+        "80@2x": "showcase/file-spreadsheets.svg"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live060",
+      "file": "Monthly budget 02.xlsx",
+      "name": "Monthly budget 02.xlsx",
+      "virtual": null,
+      "kind": "Spreadsheets",
+      "category": null,
+      "isDirectory": false,
+      "size": 1182241,
+      "modified": "2026-12-03T08:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-spreadsheets.svg",
+        "80@2x": "showcase/file-spreadsheets.svg"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live061",
+      "file": "Subscriptions 02.xlsx",
+      "name": "Subscriptions 02.xlsx",
+      "virtual": null,
+      "kind": "Spreadsheets",
+      "category": null,
+      "isDirectory": false,
+      "size": 1201622,
+      "modified": "2026-12-02T09:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-spreadsheets.svg",
+        "80@2x": "showcase/file-spreadsheets.svg"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live062",
+      "file": "Trip expenses 02.xlsx",
+      "name": "Trip expenses 02.xlsx",
+      "virtual": null,
+      "kind": "Spreadsheets",
+      "category": null,
+      "isDirectory": false,
+      "size": 1221003,
+      "modified": "2026-12-01T10:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-spreadsheets.svg",
+        "80@2x": "showcase/file-spreadsheets.svg"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live063",
+      "file": "Inventory 02.xlsx",
+      "name": "Inventory 02.xlsx",
+      "virtual": null,
+      "kind": "Spreadsheets",
+      "category": null,
+      "isDirectory": false,
+      "size": 1240384,
+      "modified": "2026-12-03T11:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-spreadsheets.svg",
+        "80@2x": "showcase/file-spreadsheets.svg"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live064",
+      "file": "Monthly budget 03.xlsx",
+      "name": "Monthly budget 03.xlsx",
+      "virtual": null,
+      "kind": "Spreadsheets",
+      "category": null,
+      "isDirectory": false,
+      "size": 1259765,
+      "modified": "2026-12-02T12:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-spreadsheets.svg",
+        "80@2x": "showcase/file-spreadsheets.svg"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live065",
+      "file": "Subscriptions 03.xlsx",
+      "name": "Subscriptions 03.xlsx",
+      "virtual": null,
+      "kind": "Spreadsheets",
+      "category": null,
+      "isDirectory": false,
+      "size": 1279146,
+      "modified": "2026-12-01T13:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-spreadsheets.svg",
+        "80@2x": "showcase/file-spreadsheets.svg"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live066",
+      "file": "Trip expenses 03.xlsx",
+      "name": "Trip expenses 03.xlsx",
+      "virtual": null,
+      "kind": "Spreadsheets",
+      "category": null,
+      "isDirectory": false,
+      "size": 1298527,
+      "modified": "2026-12-03T14:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-spreadsheets.svg",
+        "80@2x": "showcase/file-spreadsheets.svg"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live067",
+      "file": "Inventory 03.xlsx",
+      "name": "Inventory 03.xlsx",
+      "virtual": null,
+      "kind": "Spreadsheets",
+      "category": null,
+      "isDirectory": false,
+      "size": 1317908,
+      "modified": "2026-12-02T15:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-spreadsheets.svg",
+        "80@2x": "showcase/file-spreadsheets.svg"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live068",
+      "file": "Product launch 01.pptx",
+      "name": "Product launch 01.pptx",
+      "virtual": null,
+      "kind": "Presentations",
+      "category": null,
+      "isDirectory": false,
+      "size": 1337289,
+      "modified": "2026-12-01T16:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-presentations.svg",
+        "80@2x": "showcase/file-presentations.svg"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live069",
+      "file": "Design review 01.pptx",
+      "name": "Design review 01.pptx",
+      "virtual": null,
+      "kind": "Presentations",
+      "category": null,
+      "isDirectory": false,
+      "size": 1356670,
+      "modified": "2026-12-03T17:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-presentations.svg",
+        "80@2x": "showcase/file-presentations.svg"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live070",
+      "file": "Quarterly update 01.pptx",
+      "name": "Quarterly update 01.pptx",
+      "virtual": null,
+      "kind": "Presentations",
+      "category": null,
+      "isDirectory": false,
+      "size": 1376051,
+      "modified": "2026-12-02T18:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-presentations.svg",
+        "80@2x": "showcase/file-presentations.svg"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live071",
+      "file": "Product launch 02.pptx",
+      "name": "Product launch 02.pptx",
+      "virtual": null,
+      "kind": "Presentations",
+      "category": null,
+      "isDirectory": false,
+      "size": 1395432,
+      "modified": "2026-12-01T19:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-presentations.svg",
+        "80@2x": "showcase/file-presentations.svg"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live072",
+      "file": "Design review 02.pptx",
+      "name": "Design review 02.pptx",
+      "virtual": null,
+      "kind": "Presentations",
+      "category": null,
+      "isDirectory": false,
+      "size": 1414813,
+      "modified": "2026-12-03T08:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-presentations.svg",
+        "80@2x": "showcase/file-presentations.svg"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live073",
+      "file": "Quarterly update 02.pptx",
+      "name": "Quarterly update 02.pptx",
+      "virtual": null,
+      "kind": "Presentations",
+      "category": null,
+      "isDirectory": false,
+      "size": 1434194,
+      "modified": "2026-12-02T09:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-presentations.svg",
+        "80@2x": "showcase/file-presentations.svg"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live074",
+      "file": "Product launch 03.pptx",
+      "name": "Product launch 03.pptx",
+      "virtual": null,
+      "kind": "Presentations",
+      "category": null,
+      "isDirectory": false,
+      "size": 1453575,
+      "modified": "2026-12-01T10:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-presentations.svg",
+        "80@2x": "showcase/file-presentations.svg"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live075",
+      "file": "Design review 03.pptx",
+      "name": "Design review 03.pptx",
+      "virtual": null,
+      "kind": "Presentations",
+      "category": null,
+      "isDirectory": false,
+      "size": 1472956,
+      "modified": "2026-12-03T11:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-presentations.svg",
+        "80@2x": "showcase/file-presentations.svg"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live076",
+      "file": "Quarterly update 03.pptx",
+      "name": "Quarterly update 03.pptx",
+      "virtual": null,
+      "kind": "Presentations",
+      "category": null,
+      "isDirectory": false,
+      "size": 1492337,
+      "modified": "2026-12-02T12:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-presentations.svg",
+        "80@2x": "showcase/file-presentations.svg"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live077",
+      "file": "Product launch 04.pptx",
+      "name": "Product launch 04.pptx",
+      "virtual": null,
+      "kind": "Presentations",
+      "category": null,
+      "isDirectory": false,
+      "size": 1511718,
+      "modified": "2026-12-01T13:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-presentations.svg",
+        "80@2x": "showcase/file-presentations.svg"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live078",
+      "file": "Design review 04.pptx",
+      "name": "Design review 04.pptx",
+      "virtual": null,
+      "kind": "Presentations",
+      "category": null,
+      "isDirectory": false,
+      "size": 1531099,
+      "modified": "2026-12-03T14:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-presentations.svg",
+        "80@2x": "showcase/file-presentations.svg"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live079",
+      "file": "Quarterly update 04.pptx",
+      "name": "Quarterly update 04.pptx",
+      "virtual": null,
+      "kind": "Presentations",
+      "category": null,
+      "isDirectory": false,
+      "size": 1550480,
+      "modified": "2026-12-02T15:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-presentations.svg",
+        "80@2x": "showcase/file-presentations.svg"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live080",
+      "file": "Reading list 01.txt",
+      "name": "Reading list 01.txt",
+      "virtual": null,
+      "kind": "Documents",
+      "category": null,
+      "isDirectory": false,
+      "size": 249,
+      "modified": "2026-12-01T16:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-documents.svg",
+        "80@2x": "showcase/file-documents.svg"
+      },
+      "preview": {
+        "type": "text",
+        "text": "Reading list 01.txt\n\nA little room to focus.\n\nThis week\n- Finish the desktop layout\n- Review the photos from the weekend\n- Back up the project files\n\nUseful shortcuts\nSpace: Quick Look\nEscape: Close preview\n\nEverything stays in its original folder.\n"
+      },
+      "source": null
+    },
+    {
+      "id": "live081",
+      "file": "Ideas 01.txt",
+      "name": "Ideas 01.txt",
+      "virtual": null,
+      "kind": "Documents",
+      "category": null,
+      "isDirectory": false,
+      "size": 242,
+      "modified": "2026-12-03T17:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-documents.svg",
+        "80@2x": "showcase/file-documents.svg"
+      },
+      "preview": {
+        "type": "text",
+        "text": "Ideas 01.txt\n\nA little room to focus.\n\nThis week\n- Finish the desktop layout\n- Review the photos from the weekend\n- Back up the project files\n\nUseful shortcuts\nSpace: Quick Look\nEscape: Close preview\n\nEverything stays in its original folder.\n"
+      },
+      "source": null
+    },
+    {
+      "id": "live082",
+      "file": "Release notes 01.txt",
+      "name": "Release notes 01.txt",
+      "virtual": null,
+      "kind": "Documents",
+      "category": null,
+      "isDirectory": false,
+      "size": 250,
+      "modified": "2026-12-02T18:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-documents.svg",
+        "80@2x": "showcase/file-documents.svg"
+      },
+      "preview": {
+        "type": "text",
+        "text": "Release notes 01.txt\n\nA little room to focus.\n\nThis week\n- Finish the desktop layout\n- Review the photos from the weekend\n- Back up the project files\n\nUseful shortcuts\nSpace: Quick Look\nEscape: Close preview\n\nEverything stays in its original folder.\n"
+      },
+      "source": null
+    },
+    {
+      "id": "live083",
+      "file": "Meeting agenda 01.txt",
+      "name": "Meeting agenda 01.txt",
+      "virtual": null,
+      "kind": "Documents",
+      "category": null,
+      "isDirectory": false,
+      "size": 251,
+      "modified": "2026-12-01T19:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-documents.svg",
+        "80@2x": "showcase/file-documents.svg"
+      },
+      "preview": {
+        "type": "text",
+        "text": "Meeting agenda 01.txt\n\nA little room to focus.\n\nThis week\n- Finish the desktop layout\n- Review the photos from the weekend\n- Back up the project files\n\nUseful shortcuts\nSpace: Quick Look\nEscape: Close preview\n\nEverything stays in its original folder.\n"
+      },
+      "source": null
+    },
+    {
+      "id": "live084",
+      "file": "Shopping list 01.txt",
+      "name": "Shopping list 01.txt",
+      "virtual": null,
+      "kind": "Documents",
+      "category": null,
+      "isDirectory": false,
+      "size": 250,
+      "modified": "2026-12-03T08:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-documents.svg",
+        "80@2x": "showcase/file-documents.svg"
+      },
+      "preview": {
+        "type": "text",
+        "text": "Shopping list 01.txt\n\nA little room to focus.\n\nThis week\n- Finish the desktop layout\n- Review the photos from the weekend\n- Back up the project files\n\nUseful shortcuts\nSpace: Quick Look\nEscape: Close preview\n\nEverything stays in its original folder.\n"
+      },
+      "source": null
+    },
+    {
+      "id": "live085",
+      "file": "Setup guide 01.txt",
+      "name": "Setup guide 01.txt",
+      "virtual": null,
+      "kind": "Documents",
+      "category": null,
+      "isDirectory": false,
+      "size": 248,
+      "modified": "2026-12-02T09:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-documents.svg",
+        "80@2x": "showcase/file-documents.svg"
+      },
+      "preview": {
+        "type": "text",
+        "text": "Setup guide 01.txt\n\nA little room to focus.\n\nThis week\n- Finish the desktop layout\n- Review the photos from the weekend\n- Back up the project files\n\nUseful shortcuts\nSpace: Quick Look\nEscape: Close preview\n\nEverything stays in its original folder.\n"
+      },
+      "source": null
+    },
+    {
+      "id": "live086",
+      "file": "Reading list 02.txt",
+      "name": "Reading list 02.txt",
+      "virtual": null,
+      "kind": "Documents",
+      "category": null,
+      "isDirectory": false,
+      "size": 249,
+      "modified": "2026-12-01T10:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-documents.svg",
+        "80@2x": "showcase/file-documents.svg"
+      },
+      "preview": {
+        "type": "text",
+        "text": "Reading list 02.txt\n\nA little room to focus.\n\nThis week\n- Finish the desktop layout\n- Review the photos from the weekend\n- Back up the project files\n\nUseful shortcuts\nSpace: Quick Look\nEscape: Close preview\n\nEverything stays in its original folder.\n"
+      },
+      "source": null
+    },
+    {
+      "id": "live087",
+      "file": "Ideas 02.txt",
+      "name": "Ideas 02.txt",
+      "virtual": null,
+      "kind": "Documents",
+      "category": null,
+      "isDirectory": false,
+      "size": 242,
+      "modified": "2026-12-03T11:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-documents.svg",
+        "80@2x": "showcase/file-documents.svg"
+      },
+      "preview": {
+        "type": "text",
+        "text": "Ideas 02.txt\n\nA little room to focus.\n\nThis week\n- Finish the desktop layout\n- Review the photos from the weekend\n- Back up the project files\n\nUseful shortcuts\nSpace: Quick Look\nEscape: Close preview\n\nEverything stays in its original folder.\n"
+      },
+      "source": null
+    },
+    {
+      "id": "live088",
+      "file": "Release notes 02.txt",
+      "name": "Release notes 02.txt",
+      "virtual": null,
+      "kind": "Documents",
+      "category": null,
+      "isDirectory": false,
+      "size": 250,
+      "modified": "2026-12-02T12:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-documents.svg",
+        "80@2x": "showcase/file-documents.svg"
+      },
+      "preview": {
+        "type": "text",
+        "text": "Release notes 02.txt\n\nA little room to focus.\n\nThis week\n- Finish the desktop layout\n- Review the photos from the weekend\n- Back up the project files\n\nUseful shortcuts\nSpace: Quick Look\nEscape: Close preview\n\nEverything stays in its original folder.\n"
+      },
+      "source": null
+    },
+    {
+      "id": "live089",
+      "file": "Meeting agenda 02.txt",
+      "name": "Meeting agenda 02.txt",
+      "virtual": null,
+      "kind": "Documents",
+      "category": null,
+      "isDirectory": false,
+      "size": 251,
+      "modified": "2026-12-01T13:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-documents.svg",
+        "80@2x": "showcase/file-documents.svg"
+      },
+      "preview": {
+        "type": "text",
+        "text": "Meeting agenda 02.txt\n\nA little room to focus.\n\nThis week\n- Finish the desktop layout\n- Review the photos from the weekend\n- Back up the project files\n\nUseful shortcuts\nSpace: Quick Look\nEscape: Close preview\n\nEverything stays in its original folder.\n"
+      },
+      "source": null
+    },
+    {
+      "id": "live090",
+      "file": "Shopping list 02.txt",
+      "name": "Shopping list 02.txt",
+      "virtual": null,
+      "kind": "Documents",
+      "category": null,
+      "isDirectory": false,
+      "size": 250,
+      "modified": "2026-12-03T14:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-documents.svg",
+        "80@2x": "showcase/file-documents.svg"
+      },
+      "preview": {
+        "type": "text",
+        "text": "Shopping list 02.txt\n\nA little room to focus.\n\nThis week\n- Finish the desktop layout\n- Review the photos from the weekend\n- Back up the project files\n\nUseful shortcuts\nSpace: Quick Look\nEscape: Close preview\n\nEverything stays in its original folder.\n"
+      },
+      "source": null
+    },
+    {
+      "id": "live091",
+      "file": "Setup guide 02.txt",
+      "name": "Setup guide 02.txt",
+      "virtual": null,
+      "kind": "Documents",
+      "category": null,
+      "isDirectory": false,
+      "size": 248,
+      "modified": "2026-12-02T15:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-documents.svg",
+        "80@2x": "showcase/file-documents.svg"
+      },
+      "preview": {
+        "type": "text",
+        "text": "Setup guide 02.txt\n\nA little room to focus.\n\nThis week\n- Finish the desktop layout\n- Review the photos from the weekend\n- Back up the project files\n\nUseful shortcuts\nSpace: Quick Look\nEscape: Close preview\n\nEverything stays in its original folder.\n"
+      },
+      "source": null
+    },
+    {
+      "id": "live092",
+      "file": "Reading list 03.txt",
+      "name": "Reading list 03.txt",
+      "virtual": null,
+      "kind": "Documents",
+      "category": null,
+      "isDirectory": false,
+      "size": 249,
+      "modified": "2026-12-01T16:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-documents.svg",
+        "80@2x": "showcase/file-documents.svg"
+      },
+      "preview": {
+        "type": "text",
+        "text": "Reading list 03.txt\n\nA little room to focus.\n\nThis week\n- Finish the desktop layout\n- Review the photos from the weekend\n- Back up the project files\n\nUseful shortcuts\nSpace: Quick Look\nEscape: Close preview\n\nEverything stays in its original folder.\n"
+      },
+      "source": null
+    },
+    {
+      "id": "live093",
+      "file": "Ideas 03.txt",
+      "name": "Ideas 03.txt",
+      "virtual": null,
+      "kind": "Documents",
+      "category": null,
+      "isDirectory": false,
+      "size": 242,
+      "modified": "2026-12-03T17:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-documents.svg",
+        "80@2x": "showcase/file-documents.svg"
+      },
+      "preview": {
+        "type": "text",
+        "text": "Ideas 03.txt\n\nA little room to focus.\n\nThis week\n- Finish the desktop layout\n- Review the photos from the weekend\n- Back up the project files\n\nUseful shortcuts\nSpace: Quick Look\nEscape: Close preview\n\nEverything stays in its original folder.\n"
+      },
+      "source": null
+    },
+    {
+      "id": "live094",
+      "file": "Release notes 03.txt",
+      "name": "Release notes 03.txt",
+      "virtual": null,
+      "kind": "Documents",
+      "category": null,
+      "isDirectory": false,
+      "size": 250,
+      "modified": "2026-12-02T18:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-documents.svg",
+        "80@2x": "showcase/file-documents.svg"
+      },
+      "preview": {
+        "type": "text",
+        "text": "Release notes 03.txt\n\nA little room to focus.\n\nThis week\n- Finish the desktop layout\n- Review the photos from the weekend\n- Back up the project files\n\nUseful shortcuts\nSpace: Quick Look\nEscape: Close preview\n\nEverything stays in its original folder.\n"
+      },
+      "source": null
+    },
+    {
+      "id": "live095",
+      "file": "Meeting agenda 03.txt",
+      "name": "Meeting agenda 03.txt",
+      "virtual": null,
+      "kind": "Documents",
+      "category": null,
+      "isDirectory": false,
+      "size": 251,
+      "modified": "2026-12-01T19:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-documents.svg",
+        "80@2x": "showcase/file-documents.svg"
+      },
+      "preview": {
+        "type": "text",
+        "text": "Meeting agenda 03.txt\n\nA little room to focus.\n\nThis week\n- Finish the desktop layout\n- Review the photos from the weekend\n- Back up the project files\n\nUseful shortcuts\nSpace: Quick Look\nEscape: Close preview\n\nEverything stays in its original folder.\n"
+      },
+      "source": null
+    },
+    {
+      "id": "live096",
+      "file": "Shopping list 03.txt",
+      "name": "Shopping list 03.txt",
+      "virtual": null,
+      "kind": "Documents",
+      "category": null,
+      "isDirectory": false,
+      "size": 250,
+      "modified": "2026-12-03T08:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-documents.svg",
+        "80@2x": "showcase/file-documents.svg"
+      },
+      "preview": {
+        "type": "text",
+        "text": "Shopping list 03.txt\n\nA little room to focus.\n\nThis week\n- Finish the desktop layout\n- Review the photos from the weekend\n- Back up the project files\n\nUseful shortcuts\nSpace: Quick Look\nEscape: Close preview\n\nEverything stays in its original folder.\n"
+      },
+      "source": null
+    },
+    {
+      "id": "live097",
+      "file": "Setup guide 03.txt",
+      "name": "Setup guide 03.txt",
+      "virtual": null,
+      "kind": "Documents",
+      "category": null,
+      "isDirectory": false,
+      "size": 248,
+      "modified": "2026-12-02T09:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-documents.svg",
+        "80@2x": "showcase/file-documents.svg"
+      },
+      "preview": {
+        "type": "text",
+        "text": "Setup guide 03.txt\n\nA little room to focus.\n\nThis week\n- Finish the desktop layout\n- Review the photos from the weekend\n- Back up the project files\n\nUseful shortcuts\nSpace: Quick Look\nEscape: Close preview\n\nEverything stays in its original folder.\n"
+      },
+      "source": null
+    },
+    {
+      "id": "live098",
+      "file": "Reading list 04.txt",
+      "name": "Reading list 04.txt",
+      "virtual": null,
+      "kind": "Documents",
+      "category": null,
+      "isDirectory": false,
+      "size": 249,
+      "modified": "2026-12-01T10:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-documents.svg",
+        "80@2x": "showcase/file-documents.svg"
+      },
+      "preview": {
+        "type": "text",
+        "text": "Reading list 04.txt\n\nA little room to focus.\n\nThis week\n- Finish the desktop layout\n- Review the photos from the weekend\n- Back up the project files\n\nUseful shortcuts\nSpace: Quick Look\nEscape: Close preview\n\nEverything stays in its original folder.\n"
+      },
+      "source": null
+    },
+    {
+      "id": "live099",
+      "file": "Ideas 04.txt",
+      "name": "Ideas 04.txt",
+      "virtual": null,
+      "kind": "Documents",
+      "category": null,
+      "isDirectory": false,
+      "size": 242,
+      "modified": "2026-12-03T11:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-documents.svg",
+        "80@2x": "showcase/file-documents.svg"
+      },
+      "preview": {
+        "type": "text",
+        "text": "Ideas 04.txt\n\nA little room to focus.\n\nThis week\n- Finish the desktop layout\n- Review the photos from the weekend\n- Back up the project files\n\nUseful shortcuts\nSpace: Quick Look\nEscape: Close preview\n\nEverything stays in its original folder.\n"
+      },
+      "source": null
+    },
+    {
+      "id": "live100",
+      "file": "index 01.js",
+      "name": "index 01.js",
+      "virtual": null,
+      "kind": "Code",
+      "category": null,
+      "isDirectory": false,
+      "size": 241,
+      "modified": "2026-12-02T12:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-code.svg",
+        "80@2x": "showcase/file-code.svg"
+      },
+      "preview": {
+        "type": "text",
+        "text": "index 01.js\n\nA little room to focus.\n\nThis week\n- Finish the desktop layout\n- Review the photos from the weekend\n- Back up the project files\n\nUseful shortcuts\nSpace: Quick Look\nEscape: Close preview\n\nEverything stays in its original folder.\n"
+      },
+      "source": null
+    },
+    {
+      "id": "live101",
+      "file": "styles 01.js",
+      "name": "styles 01.js",
+      "virtual": null,
+      "kind": "Code",
+      "category": null,
+      "isDirectory": false,
+      "size": 242,
+      "modified": "2026-12-01T13:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-code.svg",
+        "80@2x": "showcase/file-code.svg"
+      },
+      "preview": {
+        "type": "text",
+        "text": "styles 01.js\n\nA little room to focus.\n\nThis week\n- Finish the desktop layout\n- Review the photos from the weekend\n- Back up the project files\n\nUseful shortcuts\nSpace: Quick Look\nEscape: Close preview\n\nEverything stays in its original folder.\n"
+      },
+      "source": null
+    },
+    {
+      "id": "live102",
+      "file": "app 01.js",
+      "name": "app 01.js",
+      "virtual": null,
+      "kind": "Code",
+      "category": null,
+      "isDirectory": false,
+      "size": 239,
+      "modified": "2026-12-03T14:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-code.svg",
+        "80@2x": "showcase/file-code.svg"
+      },
+      "preview": {
+        "type": "text",
+        "text": "app 01.js\n\nA little room to focus.\n\nThis week\n- Finish the desktop layout\n- Review the photos from the weekend\n- Back up the project files\n\nUseful shortcuts\nSpace: Quick Look\nEscape: Close preview\n\nEverything stays in its original folder.\n"
+      },
+      "source": null
+    },
+    {
+      "id": "live103",
+      "file": "settings 01.js",
+      "name": "settings 01.js",
+      "virtual": null,
+      "kind": "Code",
+      "category": null,
+      "isDirectory": false,
+      "size": 244,
+      "modified": "2026-12-02T15:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-code.svg",
+        "80@2x": "showcase/file-code.svg"
+      },
+      "preview": {
+        "type": "text",
+        "text": "settings 01.js\n\nA little room to focus.\n\nThis week\n- Finish the desktop layout\n- Review the photos from the weekend\n- Back up the project files\n\nUseful shortcuts\nSpace: Quick Look\nEscape: Close preview\n\nEverything stays in its original folder.\n"
+      },
+      "source": null
+    },
+    {
+      "id": "live104",
+      "file": "README 01.js",
+      "name": "README 01.js",
+      "virtual": null,
+      "kind": "Code",
+      "category": null,
+      "isDirectory": false,
+      "size": 242,
+      "modified": "2026-12-01T16:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-code.svg",
+        "80@2x": "showcase/file-code.svg"
+      },
+      "preview": {
+        "type": "text",
+        "text": "README 01.js\n\nA little room to focus.\n\nThis week\n- Finish the desktop layout\n- Review the photos from the weekend\n- Back up the project files\n\nUseful shortcuts\nSpace: Quick Look\nEscape: Close preview\n\nEverything stays in its original folder.\n"
+      },
+      "source": null
+    },
+    {
+      "id": "live105",
+      "file": "index 02.js",
+      "name": "index 02.js",
+      "virtual": null,
+      "kind": "Code",
+      "category": null,
+      "isDirectory": false,
+      "size": 241,
+      "modified": "2026-12-03T17:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-code.svg",
+        "80@2x": "showcase/file-code.svg"
+      },
+      "preview": {
+        "type": "text",
+        "text": "index 02.js\n\nA little room to focus.\n\nThis week\n- Finish the desktop layout\n- Review the photos from the weekend\n- Back up the project files\n\nUseful shortcuts\nSpace: Quick Look\nEscape: Close preview\n\nEverything stays in its original folder.\n"
+      },
+      "source": null
+    },
+    {
+      "id": "live106",
+      "file": "styles 02.js",
+      "name": "styles 02.js",
+      "virtual": null,
+      "kind": "Code",
+      "category": null,
+      "isDirectory": false,
+      "size": 242,
+      "modified": "2026-12-02T18:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-code.svg",
+        "80@2x": "showcase/file-code.svg"
+      },
+      "preview": {
+        "type": "text",
+        "text": "styles 02.js\n\nA little room to focus.\n\nThis week\n- Finish the desktop layout\n- Review the photos from the weekend\n- Back up the project files\n\nUseful shortcuts\nSpace: Quick Look\nEscape: Close preview\n\nEverything stays in its original folder.\n"
+      },
+      "source": null
+    },
+    {
+      "id": "live107",
+      "file": "app 02.js",
+      "name": "app 02.js",
+      "virtual": null,
+      "kind": "Code",
+      "category": null,
+      "isDirectory": false,
+      "size": 239,
+      "modified": "2026-12-01T19:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-code.svg",
+        "80@2x": "showcase/file-code.svg"
+      },
+      "preview": {
+        "type": "text",
+        "text": "app 02.js\n\nA little room to focus.\n\nThis week\n- Finish the desktop layout\n- Review the photos from the weekend\n- Back up the project files\n\nUseful shortcuts\nSpace: Quick Look\nEscape: Close preview\n\nEverything stays in its original folder.\n"
+      },
+      "source": null
+    },
+    {
+      "id": "live108",
+      "file": "settings 02.js",
+      "name": "settings 02.js",
+      "virtual": null,
+      "kind": "Code",
+      "category": null,
+      "isDirectory": false,
+      "size": 244,
+      "modified": "2026-12-03T08:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-code.svg",
+        "80@2x": "showcase/file-code.svg"
+      },
+      "preview": {
+        "type": "text",
+        "text": "settings 02.js\n\nA little room to focus.\n\nThis week\n- Finish the desktop layout\n- Review the photos from the weekend\n- Back up the project files\n\nUseful shortcuts\nSpace: Quick Look\nEscape: Close preview\n\nEverything stays in its original folder.\n"
+      },
+      "source": null
+    },
+    {
+      "id": "live109",
+      "file": "README 02.js",
+      "name": "README 02.js",
+      "virtual": null,
+      "kind": "Code",
+      "category": null,
+      "isDirectory": false,
+      "size": 242,
+      "modified": "2026-12-02T09:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-code.svg",
+        "80@2x": "showcase/file-code.svg"
+      },
+      "preview": {
+        "type": "text",
+        "text": "README 02.js\n\nA little room to focus.\n\nThis week\n- Finish the desktop layout\n- Review the photos from the weekend\n- Back up the project files\n\nUseful shortcuts\nSpace: Quick Look\nEscape: Close preview\n\nEverything stays in its original folder.\n"
+      },
+      "source": null
+    },
+    {
+      "id": "live110",
+      "file": "index 03.js",
+      "name": "index 03.js",
+      "virtual": null,
+      "kind": "Code",
+      "category": null,
+      "isDirectory": false,
+      "size": 241,
+      "modified": "2026-12-01T10:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-code.svg",
+        "80@2x": "showcase/file-code.svg"
+      },
+      "preview": {
+        "type": "text",
+        "text": "index 03.js\n\nA little room to focus.\n\nThis week\n- Finish the desktop layout\n- Review the photos from the weekend\n- Back up the project files\n\nUseful shortcuts\nSpace: Quick Look\nEscape: Close preview\n\nEverything stays in its original folder.\n"
+      },
+      "source": null
+    },
+    {
+      "id": "live111",
+      "file": "styles 03.js",
+      "name": "styles 03.js",
+      "virtual": null,
+      "kind": "Code",
+      "category": null,
+      "isDirectory": false,
+      "size": 242,
+      "modified": "2026-12-03T11:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-code.svg",
+        "80@2x": "showcase/file-code.svg"
+      },
+      "preview": {
+        "type": "text",
+        "text": "styles 03.js\n\nA little room to focus.\n\nThis week\n- Finish the desktop layout\n- Review the photos from the weekend\n- Back up the project files\n\nUseful shortcuts\nSpace: Quick Look\nEscape: Close preview\n\nEverything stays in its original folder.\n"
+      },
+      "source": null
+    },
+    {
+      "id": "live112",
+      "file": "app 03.js",
+      "name": "app 03.js",
+      "virtual": null,
+      "kind": "Code",
+      "category": null,
+      "isDirectory": false,
+      "size": 239,
+      "modified": "2026-12-02T12:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-code.svg",
+        "80@2x": "showcase/file-code.svg"
+      },
+      "preview": {
+        "type": "text",
+        "text": "app 03.js\n\nA little room to focus.\n\nThis week\n- Finish the desktop layout\n- Review the photos from the weekend\n- Back up the project files\n\nUseful shortcuts\nSpace: Quick Look\nEscape: Close preview\n\nEverything stays in its original folder.\n"
+      },
+      "source": null
+    },
+    {
+      "id": "live113",
+      "file": "settings 03.js",
+      "name": "settings 03.js",
+      "virtual": null,
+      "kind": "Code",
+      "category": null,
+      "isDirectory": false,
+      "size": 244,
+      "modified": "2026-12-01T13:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-code.svg",
+        "80@2x": "showcase/file-code.svg"
+      },
+      "preview": {
+        "type": "text",
+        "text": "settings 03.js\n\nA little room to focus.\n\nThis week\n- Finish the desktop layout\n- Review the photos from the weekend\n- Back up the project files\n\nUseful shortcuts\nSpace: Quick Look\nEscape: Close preview\n\nEverything stays in its original folder.\n"
+      },
+      "source": null
+    },
+    {
+      "id": "live114",
+      "file": "README 03.js",
+      "name": "README 03.js",
+      "virtual": null,
+      "kind": "Code",
+      "category": null,
+      "isDirectory": false,
+      "size": 242,
+      "modified": "2026-12-03T14:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-code.svg",
+        "80@2x": "showcase/file-code.svg"
+      },
+      "preview": {
+        "type": "text",
+        "text": "README 03.js\n\nA little room to focus.\n\nThis week\n- Finish the desktop layout\n- Review the photos from the weekend\n- Back up the project files\n\nUseful shortcuts\nSpace: Quick Look\nEscape: Close preview\n\nEverything stays in its original folder.\n"
+      },
+      "source": null
+    },
+    {
+      "id": "live115",
+      "file": "index 04.js",
+      "name": "index 04.js",
+      "virtual": null,
+      "kind": "Code",
+      "category": null,
+      "isDirectory": false,
+      "size": 241,
+      "modified": "2026-12-02T15:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-code.svg",
+        "80@2x": "showcase/file-code.svg"
+      },
+      "preview": {
+        "type": "text",
+        "text": "index 04.js\n\nA little room to focus.\n\nThis week\n- Finish the desktop layout\n- Review the photos from the weekend\n- Back up the project files\n\nUseful shortcuts\nSpace: Quick Look\nEscape: Close preview\n\nEverything stays in its original folder.\n"
+      },
+      "source": null
+    },
+    {
+      "id": "live116",
+      "file": "styles 04.js",
+      "name": "styles 04.js",
+      "virtual": null,
+      "kind": "Code",
+      "category": null,
+      "isDirectory": false,
+      "size": 242,
+      "modified": "2026-12-01T16:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-code.svg",
+        "80@2x": "showcase/file-code.svg"
+      },
+      "preview": {
+        "type": "text",
+        "text": "styles 04.js\n\nA little room to focus.\n\nThis week\n- Finish the desktop layout\n- Review the photos from the weekend\n- Back up the project files\n\nUseful shortcuts\nSpace: Quick Look\nEscape: Close preview\n\nEverything stays in its original folder.\n"
+      },
+      "source": null
+    },
+    {
+      "id": "live117",
+      "file": "app 04.js",
+      "name": "app 04.js",
+      "virtual": null,
+      "kind": "Code",
+      "category": null,
+      "isDirectory": false,
+      "size": 239,
+      "modified": "2026-12-03T17:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-code.svg",
+        "80@2x": "showcase/file-code.svg"
+      },
+      "preview": {
+        "type": "text",
+        "text": "app 04.js\n\nA little room to focus.\n\nThis week\n- Finish the desktop layout\n- Review the photos from the weekend\n- Back up the project files\n\nUseful shortcuts\nSpace: Quick Look\nEscape: Close preview\n\nEverything stays in its original folder.\n"
+      },
+      "source": null
+    },
+    {
+      "id": "live118",
+      "file": "settings 04.js",
+      "name": "settings 04.js",
+      "virtual": null,
+      "kind": "Code",
+      "category": null,
+      "isDirectory": false,
+      "size": 244,
+      "modified": "2026-12-02T18:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-code.svg",
+        "80@2x": "showcase/file-code.svg"
+      },
+      "preview": {
+        "type": "text",
+        "text": "settings 04.js\n\nA little room to focus.\n\nThis week\n- Finish the desktop layout\n- Review the photos from the weekend\n- Back up the project files\n\nUseful shortcuts\nSpace: Quick Look\nEscape: Close preview\n\nEverything stays in its original folder.\n"
+      },
+      "source": null
+    },
+    {
+      "id": "live119",
+      "file": "README 04.js",
+      "name": "README 04.js",
+      "virtual": null,
+      "kind": "Code",
+      "category": null,
+      "isDirectory": false,
+      "size": 242,
+      "modified": "2026-12-01T19:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-code.svg",
+        "80@2x": "showcase/file-code.svg"
+      },
+      "preview": {
+        "type": "text",
+        "text": "README 04.js\n\nA little room to focus.\n\nThis week\n- Finish the desktop layout\n- Review the photos from the weekend\n- Back up the project files\n\nUseful shortcuts\nSpace: Quick Look\nEscape: Close preview\n\nEverything stays in its original folder.\n"
+      },
+      "source": null
+    },
+    {
+      "id": "live120",
+      "file": "Desk lamp 01.blend",
+      "name": "Desk lamp 01.blend",
+      "virtual": null,
+      "kind": "Models3D",
+      "category": null,
+      "isDirectory": false,
+      "size": 2345101,
+      "modified": "2026-12-03T08:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "icons/item10-48@1x.png",
+        "80@2x": "icons/item10-48@1x.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live121",
+      "file": "Keyboard case 01.blend",
+      "name": "Keyboard case 01.blend",
+      "virtual": null,
+      "kind": "Models3D",
+      "category": null,
+      "isDirectory": false,
+      "size": 2364482,
+      "modified": "2026-12-02T09:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "icons/item10-48@1x.png",
+        "80@2x": "icons/item10-48@1x.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live122",
+      "file": "Room layout 01.blend",
+      "name": "Room layout 01.blend",
+      "virtual": null,
+      "kind": "Models3D",
+      "category": null,
+      "isDirectory": false,
+      "size": 2383863,
+      "modified": "2026-12-01T10:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "icons/item10-48@1x.png",
+        "80@2x": "icons/item10-48@1x.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live123",
+      "file": "Desk lamp 02.blend",
+      "name": "Desk lamp 02.blend",
+      "virtual": null,
+      "kind": "Models3D",
+      "category": null,
+      "isDirectory": false,
+      "size": 2403244,
+      "modified": "2026-12-03T11:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "icons/item10-48@1x.png",
+        "80@2x": "icons/item10-48@1x.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live124",
+      "file": "Keyboard case 02.blend",
+      "name": "Keyboard case 02.blend",
+      "virtual": null,
+      "kind": "Models3D",
+      "category": null,
+      "isDirectory": false,
+      "size": 2422625,
+      "modified": "2026-12-02T12:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "icons/item10-48@1x.png",
+        "80@2x": "icons/item10-48@1x.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live125",
+      "file": "Room layout 02.blend",
+      "name": "Room layout 02.blend",
+      "virtual": null,
+      "kind": "Models3D",
+      "category": null,
+      "isDirectory": false,
+      "size": 2442006,
+      "modified": "2026-12-01T13:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "icons/item10-48@1x.png",
+        "80@2x": "icons/item10-48@1x.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live126",
+      "file": "Desk lamp 03.blend",
+      "name": "Desk lamp 03.blend",
+      "virtual": null,
+      "kind": "Models3D",
+      "category": null,
+      "isDirectory": false,
+      "size": 2461387,
+      "modified": "2026-12-03T14:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "icons/item10-48@1x.png",
+        "80@2x": "icons/item10-48@1x.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live127",
+      "file": "Keyboard case 03.blend",
+      "name": "Keyboard case 03.blend",
+      "virtual": null,
+      "kind": "Models3D",
+      "category": null,
+      "isDirectory": false,
+      "size": 2480768,
+      "modified": "2026-12-02T15:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "icons/item10-48@1x.png",
+        "80@2x": "icons/item10-48@1x.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live128",
+      "file": "Room layout 03.blend",
+      "name": "Room layout 03.blend",
+      "virtual": null,
+      "kind": "Models3D",
+      "category": null,
+      "isDirectory": false,
+      "size": 2500149,
+      "modified": "2026-12-01T16:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "icons/item10-48@1x.png",
+        "80@2x": "icons/item10-48@1x.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live129",
+      "file": "Desk lamp 04.blend",
+      "name": "Desk lamp 04.blend",
+      "virtual": null,
+      "kind": "Models3D",
+      "category": null,
+      "isDirectory": false,
+      "size": 2519530,
+      "modified": "2026-12-03T17:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "icons/item10-48@1x.png",
+        "80@2x": "icons/item10-48@1x.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live130",
+      "file": "Keyboard case 04.blend",
+      "name": "Keyboard case 04.blend",
+      "virtual": null,
+      "kind": "Models3D",
+      "category": null,
+      "isDirectory": false,
+      "size": 2538911,
+      "modified": "2026-12-02T18:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "icons/item10-48@1x.png",
+        "80@2x": "icons/item10-48@1x.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live131",
+      "file": "Room layout 04.blend",
+      "name": "Room layout 04.blend",
+      "virtual": null,
+      "kind": "Models3D",
+      "category": null,
+      "isDirectory": false,
+      "size": 2558292,
+      "modified": "2026-12-01T19:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "icons/item10-48@1x.png",
+        "80@2x": "icons/item10-48@1x.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live132",
+      "file": "Project backup 01.zip",
+      "name": "Project backup 01.zip",
+      "virtual": null,
+      "kind": "Archives",
+      "category": null,
+      "isDirectory": false,
+      "size": 2577673,
+      "modified": "2026-12-03T08:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-archives.png",
+        "80@2x": "showcase/file-archives.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live133",
+      "file": "Photos export 01.zip",
+      "name": "Photos export 01.zip",
+      "virtual": null,
+      "kind": "Archives",
+      "category": null,
+      "isDirectory": false,
+      "size": 2597054,
+      "modified": "2026-12-02T09:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-archives.png",
+        "80@2x": "showcase/file-archives.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live134",
+      "file": "Design assets 01.zip",
+      "name": "Design assets 01.zip",
+      "virtual": null,
+      "kind": "Archives",
+      "category": null,
+      "isDirectory": false,
+      "size": 2616435,
+      "modified": "2026-12-01T10:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-archives.png",
+        "80@2x": "showcase/file-archives.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live135",
+      "file": "Game saves 01.zip",
+      "name": "Game saves 01.zip",
+      "virtual": null,
+      "kind": "Archives",
+      "category": null,
+      "isDirectory": false,
+      "size": 2635816,
+      "modified": "2026-12-03T11:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-archives.png",
+        "80@2x": "showcase/file-archives.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live136",
+      "file": "Downloads 01.zip",
+      "name": "Downloads 01.zip",
+      "virtual": null,
+      "kind": "Archives",
+      "category": null,
+      "isDirectory": false,
+      "size": 2655197,
+      "modified": "2026-12-02T12:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-archives.png",
+        "80@2x": "showcase/file-archives.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live137",
+      "file": "Project backup 02.zip",
+      "name": "Project backup 02.zip",
+      "virtual": null,
+      "kind": "Archives",
+      "category": null,
+      "isDirectory": false,
+      "size": 2674578,
+      "modified": "2026-12-01T13:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-archives.png",
+        "80@2x": "showcase/file-archives.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live138",
+      "file": "Photos export 02.zip",
+      "name": "Photos export 02.zip",
+      "virtual": null,
+      "kind": "Archives",
+      "category": null,
+      "isDirectory": false,
+      "size": 2693959,
+      "modified": "2026-12-03T14:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-archives.png",
+        "80@2x": "showcase/file-archives.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live139",
+      "file": "Design assets 02.zip",
+      "name": "Design assets 02.zip",
+      "virtual": null,
+      "kind": "Archives",
+      "category": null,
+      "isDirectory": false,
+      "size": 2713340,
+      "modified": "2026-12-02T15:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-archives.png",
+        "80@2x": "showcase/file-archives.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live140",
+      "file": "Game saves 02.zip",
+      "name": "Game saves 02.zip",
+      "virtual": null,
+      "kind": "Archives",
+      "category": null,
+      "isDirectory": false,
+      "size": 2732721,
+      "modified": "2026-12-01T16:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-archives.png",
+        "80@2x": "showcase/file-archives.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live141",
+      "file": "Downloads 02.zip",
+      "name": "Downloads 02.zip",
+      "virtual": null,
+      "kind": "Archives",
+      "category": null,
+      "isDirectory": false,
+      "size": 2752102,
+      "modified": "2026-12-03T17:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-archives.png",
+        "80@2x": "showcase/file-archives.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live142",
+      "file": "Project backup 03.zip",
+      "name": "Project backup 03.zip",
+      "virtual": null,
+      "kind": "Archives",
+      "category": null,
+      "isDirectory": false,
+      "size": 2771483,
+      "modified": "2026-12-02T18:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-archives.png",
+        "80@2x": "showcase/file-archives.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live143",
+      "file": "Photos export 03.zip",
+      "name": "Photos export 03.zip",
+      "virtual": null,
+      "kind": "Archives",
+      "category": null,
+      "isDirectory": false,
+      "size": 2790864,
+      "modified": "2026-12-01T19:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-archives.png",
+        "80@2x": "showcase/file-archives.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live144",
+      "file": "Design assets 03.zip",
+      "name": "Design assets 03.zip",
+      "virtual": null,
+      "kind": "Archives",
+      "category": null,
+      "isDirectory": false,
+      "size": 2810245,
+      "modified": "2026-12-03T08:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-archives.png",
+        "80@2x": "showcase/file-archives.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live145",
+      "file": "Game saves 03.zip",
+      "name": "Game saves 03.zip",
+      "virtual": null,
+      "kind": "Archives",
+      "category": null,
+      "isDirectory": false,
+      "size": 2829626,
+      "modified": "2026-12-02T09:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-archives.png",
+        "80@2x": "showcase/file-archives.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live146",
+      "file": "Downloads 03.zip",
+      "name": "Downloads 03.zip",
+      "virtual": null,
+      "kind": "Archives",
+      "category": null,
+      "isDirectory": false,
+      "size": 2849007,
+      "modified": "2026-12-01T10:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-archives.png",
+        "80@2x": "showcase/file-archives.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live147",
+      "file": "Project backup 04.zip",
+      "name": "Project backup 04.zip",
+      "virtual": null,
+      "kind": "Archives",
+      "category": null,
+      "isDirectory": false,
+      "size": 2868388,
+      "modified": "2026-12-03T11:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-archives.png",
+        "80@2x": "showcase/file-archives.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live148",
+      "file": "Photos export 04.zip",
+      "name": "Photos export 04.zip",
+      "virtual": null,
+      "kind": "Archives",
+      "category": null,
+      "isDirectory": false,
+      "size": 2887769,
+      "modified": "2026-12-02T12:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-archives.png",
+        "80@2x": "showcase/file-archives.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live149",
+      "file": "Design assets 04.zip",
+      "name": "Design assets 04.zip",
+      "virtual": null,
+      "kind": "Archives",
+      "category": null,
+      "isDirectory": false,
+      "size": 2907150,
+      "modified": "2026-12-01T13:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-archives.png",
+        "80@2x": "showcase/file-archives.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live150",
+      "file": "Game saves 04.zip",
+      "name": "Game saves 04.zip",
+      "virtual": null,
+      "kind": "Archives",
+      "category": null,
+      "isDirectory": false,
+      "size": 2926531,
+      "modified": "2026-12-03T14:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-archives.png",
+        "80@2x": "showcase/file-archives.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live151",
+      "file": "Downloads 04.zip",
+      "name": "Downloads 04.zip",
+      "virtual": null,
+      "kind": "Archives",
+      "category": null,
+      "isDirectory": false,
+      "size": 2945912,
+      "modified": "2026-12-02T15:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-archives.png",
+        "80@2x": "showcase/file-archives.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live152",
+      "file": "Weekend trip 01.mp4",
+      "name": "Weekend trip 01.mp4",
+      "virtual": null,
+      "kind": "Videos",
+      "category": null,
+      "isDirectory": false,
+      "size": 20971520,
+      "modified": "2026-12-01T16:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-videos.png",
+        "80@2x": "showcase/file-videos.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live153",
+      "file": "Game highlight 01.mp4",
+      "name": "Game highlight 01.mp4",
+      "virtual": null,
+      "kind": "Videos",
+      "category": null,
+      "isDirectory": false,
+      "size": 33554432,
+      "modified": "2026-12-03T17:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-videos.png",
+        "80@2x": "showcase/file-videos.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live154",
+      "file": "Desktop recording 01.mp4",
+      "name": "Desktop recording 01.mp4",
+      "virtual": null,
+      "kind": "Videos",
+      "category": null,
+      "isDirectory": false,
+      "size": 46137344,
+      "modified": "2026-12-02T18:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-videos.png",
+        "80@2x": "showcase/file-videos.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live155",
+      "file": "Launch teaser 01.mp4",
+      "name": "Launch teaser 01.mp4",
+      "virtual": null,
+      "kind": "Videos",
+      "category": null,
+      "isDirectory": false,
+      "size": 58720256,
+      "modified": "2026-12-01T19:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-videos.png",
+        "80@2x": "showcase/file-videos.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live156",
+      "file": "Camera test 01.mp4",
+      "name": "Camera test 01.mp4",
+      "virtual": null,
+      "kind": "Videos",
+      "category": null,
+      "isDirectory": false,
+      "size": 71303168,
+      "modified": "2026-12-03T08:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-videos.png",
+        "80@2x": "showcase/file-videos.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live157",
+      "file": "Weekend trip 02.mp4",
+      "name": "Weekend trip 02.mp4",
+      "virtual": null,
+      "kind": "Videos",
+      "category": null,
+      "isDirectory": false,
+      "size": 83886080,
+      "modified": "2026-12-02T09:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-videos.png",
+        "80@2x": "showcase/file-videos.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live158",
+      "file": "Game highlight 02.mp4",
+      "name": "Game highlight 02.mp4",
+      "virtual": null,
+      "kind": "Videos",
+      "category": null,
+      "isDirectory": false,
+      "size": 96468992,
+      "modified": "2026-12-01T10:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-videos.png",
+        "80@2x": "showcase/file-videos.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live159",
+      "file": "Desktop recording 02.mp4",
+      "name": "Desktop recording 02.mp4",
+      "virtual": null,
+      "kind": "Videos",
+      "category": null,
+      "isDirectory": false,
+      "size": 109051904,
+      "modified": "2026-12-03T11:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-videos.png",
+        "80@2x": "showcase/file-videos.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live160",
+      "file": "Launch teaser 02.mp4",
+      "name": "Launch teaser 02.mp4",
+      "virtual": null,
+      "kind": "Videos",
+      "category": null,
+      "isDirectory": false,
+      "size": 20971520,
+      "modified": "2026-12-02T12:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-videos.png",
+        "80@2x": "showcase/file-videos.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live161",
+      "file": "Camera test 02.mp4",
+      "name": "Camera test 02.mp4",
+      "virtual": null,
+      "kind": "Videos",
+      "category": null,
+      "isDirectory": false,
+      "size": 33554432,
+      "modified": "2026-12-01T13:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-videos.png",
+        "80@2x": "showcase/file-videos.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live162",
+      "file": "Weekend trip 03.mp4",
+      "name": "Weekend trip 03.mp4",
+      "virtual": null,
+      "kind": "Videos",
+      "category": null,
+      "isDirectory": false,
+      "size": 46137344,
+      "modified": "2026-12-03T14:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-videos.png",
+        "80@2x": "showcase/file-videos.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live163",
+      "file": "Game highlight 03.mp4",
+      "name": "Game highlight 03.mp4",
+      "virtual": null,
+      "kind": "Videos",
+      "category": null,
+      "isDirectory": false,
+      "size": 58720256,
+      "modified": "2026-12-02T15:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-videos.png",
+        "80@2x": "showcase/file-videos.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live164",
+      "file": "Desktop recording 03.mp4",
+      "name": "Desktop recording 03.mp4",
+      "virtual": null,
+      "kind": "Videos",
+      "category": null,
+      "isDirectory": false,
+      "size": 71303168,
+      "modified": "2026-12-01T16:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-videos.png",
+        "80@2x": "showcase/file-videos.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live165",
+      "file": "Launch teaser 03.mp4",
+      "name": "Launch teaser 03.mp4",
+      "virtual": null,
+      "kind": "Videos",
+      "category": null,
+      "isDirectory": false,
+      "size": 83886080,
+      "modified": "2026-12-03T17:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-videos.png",
+        "80@2x": "showcase/file-videos.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live166",
+      "file": "Camera test 03.mp4",
+      "name": "Camera test 03.mp4",
+      "virtual": null,
+      "kind": "Videos",
+      "category": null,
+      "isDirectory": false,
+      "size": 96468992,
+      "modified": "2026-12-02T18:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-videos.png",
+        "80@2x": "showcase/file-videos.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live167",
+      "file": "Weekend trip 04.mp4",
+      "name": "Weekend trip 04.mp4",
+      "virtual": null,
+      "kind": "Videos",
+      "category": null,
+      "isDirectory": false,
+      "size": 109051904,
+      "modified": "2026-12-01T19:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-videos.png",
+        "80@2x": "showcase/file-videos.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live168",
+      "file": "Game highlight 04.mp4",
+      "name": "Game highlight 04.mp4",
+      "virtual": null,
+      "kind": "Videos",
+      "category": null,
+      "isDirectory": false,
+      "size": 20971520,
+      "modified": "2026-12-03T08:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-videos.png",
+        "80@2x": "showcase/file-videos.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live169",
+      "file": "Desktop recording 04.mp4",
+      "name": "Desktop recording 04.mp4",
+      "virtual": null,
+      "kind": "Videos",
+      "category": null,
+      "isDirectory": false,
+      "size": 33554432,
+      "modified": "2026-12-02T09:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-videos.png",
+        "80@2x": "showcase/file-videos.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live170",
+      "file": "Launch teaser 04.mp4",
+      "name": "Launch teaser 04.mp4",
+      "virtual": null,
+      "kind": "Videos",
+      "category": null,
+      "isDirectory": false,
+      "size": 46137344,
+      "modified": "2026-12-01T10:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-videos.png",
+        "80@2x": "showcase/file-videos.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live171",
+      "file": "Camera test 04.mp4",
+      "name": "Camera test 04.mp4",
+      "virtual": null,
+      "kind": "Videos",
+      "category": null,
+      "isDirectory": false,
+      "size": 58720256,
+      "modified": "2026-12-03T11:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-videos.png",
+        "80@2x": "showcase/file-videos.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live172",
+      "file": "Night drive 01.mp3",
+      "name": "Night drive 01.mp3",
+      "virtual": null,
+      "kind": "Music",
+      "category": null,
+      "isDirectory": false,
+      "size": 4194304,
+      "modified": "2026-12-02T12:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-music.png",
+        "80@2x": "showcase/file-music.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live173",
+      "file": "Acoustic session 01.mp3",
+      "name": "Acoustic session 01.mp3",
+      "virtual": null,
+      "kind": "Music",
+      "category": null,
+      "isDirectory": false,
+      "size": 5242880,
+      "modified": "2026-12-01T13:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-music.png",
+        "80@2x": "showcase/file-music.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live174",
+      "file": "Focus playlist 01.mp3",
+      "name": "Focus playlist 01.mp3",
+      "virtual": null,
+      "kind": "Music",
+      "category": null,
+      "isDirectory": false,
+      "size": 6291456,
+      "modified": "2026-12-03T14:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-music.png",
+        "80@2x": "showcase/file-music.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live175",
+      "file": "Voice note 01.mp3",
+      "name": "Voice note 01.mp3",
+      "virtual": null,
+      "kind": "Music",
+      "category": null,
+      "isDirectory": false,
+      "size": 7340032,
+      "modified": "2026-12-02T15:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-music.png",
+        "80@2x": "showcase/file-music.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live176",
+      "file": "Piano sketch 01.mp3",
+      "name": "Piano sketch 01.mp3",
+      "virtual": null,
+      "kind": "Music",
+      "category": null,
+      "isDirectory": false,
+      "size": 8388608,
+      "modified": "2026-12-01T16:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-music.png",
+        "80@2x": "showcase/file-music.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live177",
+      "file": "Night drive 02.mp3",
+      "name": "Night drive 02.mp3",
+      "virtual": null,
+      "kind": "Music",
+      "category": null,
+      "isDirectory": false,
+      "size": 9437184,
+      "modified": "2026-12-03T17:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-music.png",
+        "80@2x": "showcase/file-music.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live178",
+      "file": "Acoustic session 02.mp3",
+      "name": "Acoustic session 02.mp3",
+      "virtual": null,
+      "kind": "Music",
+      "category": null,
+      "isDirectory": false,
+      "size": 10485760,
+      "modified": "2026-12-02T18:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-music.png",
+        "80@2x": "showcase/file-music.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live179",
+      "file": "Focus playlist 02.mp3",
+      "name": "Focus playlist 02.mp3",
+      "virtual": null,
+      "kind": "Music",
+      "category": null,
+      "isDirectory": false,
+      "size": 11534336,
+      "modified": "2026-12-01T19:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-music.png",
+        "80@2x": "showcase/file-music.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live180",
+      "file": "Voice note 02.mp3",
+      "name": "Voice note 02.mp3",
+      "virtual": null,
+      "kind": "Music",
+      "category": null,
+      "isDirectory": false,
+      "size": 3145728,
+      "modified": "2026-12-03T08:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-music.png",
+        "80@2x": "showcase/file-music.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live181",
+      "file": "Piano sketch 02.mp3",
+      "name": "Piano sketch 02.mp3",
+      "virtual": null,
+      "kind": "Music",
+      "category": null,
+      "isDirectory": false,
+      "size": 4194304,
+      "modified": "2026-12-02T09:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-music.png",
+        "80@2x": "showcase/file-music.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live182",
+      "file": "Night drive 03.mp3",
+      "name": "Night drive 03.mp3",
+      "virtual": null,
+      "kind": "Music",
+      "category": null,
+      "isDirectory": false,
+      "size": 5242880,
+      "modified": "2026-12-01T10:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-music.png",
+        "80@2x": "showcase/file-music.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live183",
+      "file": "Acoustic session 03.mp3",
+      "name": "Acoustic session 03.mp3",
+      "virtual": null,
+      "kind": "Music",
+      "category": null,
+      "isDirectory": false,
+      "size": 6291456,
+      "modified": "2026-12-03T11:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-music.png",
+        "80@2x": "showcase/file-music.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live184",
+      "file": "Focus playlist 03.mp3",
+      "name": "Focus playlist 03.mp3",
+      "virtual": null,
+      "kind": "Music",
+      "category": null,
+      "isDirectory": false,
+      "size": 7340032,
+      "modified": "2026-12-02T12:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-music.png",
+        "80@2x": "showcase/file-music.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live185",
+      "file": "Voice note 03.mp3",
+      "name": "Voice note 03.mp3",
+      "virtual": null,
+      "kind": "Music",
+      "category": null,
+      "isDirectory": false,
+      "size": 8388608,
+      "modified": "2026-12-01T13:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-music.png",
+        "80@2x": "showcase/file-music.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live186",
+      "file": "Piano sketch 03.mp3",
+      "name": "Piano sketch 03.mp3",
+      "virtual": null,
+      "kind": "Music",
+      "category": null,
+      "isDirectory": false,
+      "size": 9437184,
+      "modified": "2026-12-03T14:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-music.png",
+        "80@2x": "showcase/file-music.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live187",
+      "file": "Night drive 04.mp3",
+      "name": "Night drive 04.mp3",
+      "virtual": null,
+      "kind": "Music",
+      "category": null,
+      "isDirectory": false,
+      "size": 10485760,
+      "modified": "2026-12-02T15:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-music.png",
+        "80@2x": "showcase/file-music.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live188",
+      "file": "Acoustic session 04.mp3",
+      "name": "Acoustic session 04.mp3",
+      "virtual": null,
+      "kind": "Music",
+      "category": null,
+      "isDirectory": false,
+      "size": 11534336,
+      "modified": "2026-12-01T16:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-music.png",
+        "80@2x": "showcase/file-music.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live189",
+      "file": "Focus playlist 04.mp3",
+      "name": "Focus playlist 04.mp3",
+      "virtual": null,
+      "kind": "Music",
+      "category": null,
+      "isDirectory": false,
+      "size": 3145728,
+      "modified": "2026-12-03T17:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-music.png",
+        "80@2x": "showcase/file-music.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live190",
+      "file": "Voice note 04.mp3",
+      "name": "Voice note 04.mp3",
+      "virtual": null,
+      "kind": "Music",
+      "category": null,
+      "isDirectory": false,
+      "size": 4194304,
+      "modified": "2026-12-02T18:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-music.png",
+        "80@2x": "showcase/file-music.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live191",
+      "file": "Piano sketch 04.mp3",
+      "name": "Piano sketch 04.mp3",
+      "virtual": null,
+      "kind": "Music",
+      "category": null,
+      "isDirectory": false,
+      "size": 5242880,
+      "modified": "2026-12-01T19:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-music.png",
+        "80@2x": "showcase/file-music.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live192",
+      "file": "Project proposal 01.pdf",
+      "name": "Project proposal 01.pdf",
+      "virtual": null,
+      "kind": "Pdfs",
+      "category": null,
+      "isDirectory": false,
+      "size": 1816,
+      "modified": "2026-12-03T08:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-pdfs.svg",
+        "80@2x": "showcase/file-pdfs.svg"
+      },
+      "preview": {
+        "type": "image",
+        "src": "showcase/document-0.png",
+        "file": "showcase/document-0.pdf"
+      },
+      "source": null
+    },
+    {
+      "id": "live193",
+      "file": "Travel itinerary 01.pdf",
+      "name": "Travel itinerary 01.pdf",
+      "virtual": null,
+      "kind": "Pdfs",
+      "category": null,
+      "isDirectory": false,
+      "size": 1816,
+      "modified": "2026-12-02T09:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-pdfs.svg",
+        "80@2x": "showcase/file-pdfs.svg"
+      },
+      "preview": {
+        "type": "image",
+        "src": "showcase/document-1.png",
+        "file": "showcase/document-1.pdf"
+      },
+      "source": null
+    },
+    {
+      "id": "live194",
+      "file": "Invoice 01.pdf",
+      "name": "Invoice 01.pdf",
+      "virtual": null,
+      "kind": "Pdfs",
+      "category": null,
+      "isDirectory": false,
+      "size": 1804,
+      "modified": "2026-12-01T10:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-pdfs.svg",
+        "80@2x": "showcase/file-pdfs.svg"
+      },
+      "preview": {
+        "type": "image",
+        "src": "showcase/document-2.png",
+        "file": "showcase/document-2.pdf"
+      },
+      "source": null
+    },
+    {
+      "id": "live195",
+      "file": "User guide 01.pdf",
+      "name": "User guide 01.pdf",
+      "virtual": null,
+      "kind": "Pdfs",
+      "category": null,
+      "isDirectory": false,
+      "size": 1808,
+      "modified": "2026-12-03T11:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-pdfs.svg",
+        "80@2x": "showcase/file-pdfs.svg"
+      },
+      "preview": {
+        "type": "image",
+        "src": "showcase/document-3.png",
+        "file": "showcase/document-3.pdf"
+      },
+      "source": null
+    },
+    {
+      "id": "live196",
+      "file": "Project proposal 02.pdf",
+      "name": "Project proposal 02.pdf",
+      "virtual": null,
+      "kind": "Pdfs",
+      "category": null,
+      "isDirectory": false,
+      "size": 1816,
+      "modified": "2026-12-02T12:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-pdfs.svg",
+        "80@2x": "showcase/file-pdfs.svg"
+      },
+      "preview": {
+        "type": "image",
+        "src": "showcase/document-4.png",
+        "file": "showcase/document-4.pdf"
+      },
+      "source": null
+    },
+    {
+      "id": "live197",
+      "file": "Travel itinerary 02.pdf",
+      "name": "Travel itinerary 02.pdf",
+      "virtual": null,
+      "kind": "Pdfs",
+      "category": null,
+      "isDirectory": false,
+      "size": 1816,
+      "modified": "2026-12-01T13:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-pdfs.svg",
+        "80@2x": "showcase/file-pdfs.svg"
+      },
+      "preview": {
+        "type": "image",
+        "src": "showcase/document-5.png",
+        "file": "showcase/document-5.pdf"
+      },
+      "source": null
+    },
+    {
+      "id": "live198",
+      "file": "Invoice 02.pdf",
+      "name": "Invoice 02.pdf",
+      "virtual": null,
+      "kind": "Pdfs",
+      "category": null,
+      "isDirectory": false,
+      "size": 1804,
+      "modified": "2026-12-03T14:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-pdfs.svg",
+        "80@2x": "showcase/file-pdfs.svg"
+      },
+      "preview": {
+        "type": "image",
+        "src": "showcase/document-6.png",
+        "file": "showcase/document-6.pdf"
+      },
+      "source": null
+    },
+    {
+      "id": "live199",
+      "file": "User guide 02.pdf",
+      "name": "User guide 02.pdf",
+      "virtual": null,
+      "kind": "Pdfs",
+      "category": null,
+      "isDirectory": false,
+      "size": 1808,
+      "modified": "2026-12-02T15:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-pdfs.svg",
+        "80@2x": "showcase/file-pdfs.svg"
+      },
+      "preview": {
+        "type": "image",
+        "src": "showcase/document-7.png",
+        "file": "showcase/document-7.pdf"
+      },
+      "source": null
+    },
+    {
+      "id": "live200",
+      "file": "Project proposal 03.pdf",
+      "name": "Project proposal 03.pdf",
+      "virtual": null,
+      "kind": "Pdfs",
+      "category": null,
+      "isDirectory": false,
+      "size": 1816,
+      "modified": "2026-12-01T16:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-pdfs.svg",
+        "80@2x": "showcase/file-pdfs.svg"
+      },
+      "preview": {
+        "type": "image",
+        "src": "showcase/document-8.png",
+        "file": "showcase/document-8.pdf"
+      },
+      "source": null
+    },
+    {
+      "id": "live201",
+      "file": "Travel itinerary 03.pdf",
+      "name": "Travel itinerary 03.pdf",
+      "virtual": null,
+      "kind": "Pdfs",
+      "category": null,
+      "isDirectory": false,
+      "size": 1818,
+      "modified": "2026-12-03T17:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-pdfs.svg",
+        "80@2x": "showcase/file-pdfs.svg"
+      },
+      "preview": {
+        "type": "image",
+        "src": "showcase/document-9.png",
+        "file": "showcase/document-9.pdf"
+      },
+      "source": null
+    },
+    {
+      "id": "live202",
+      "file": "Invoice 03.pdf",
+      "name": "Invoice 03.pdf",
+      "virtual": null,
+      "kind": "Pdfs",
+      "category": null,
+      "isDirectory": false,
+      "size": 1804,
+      "modified": "2026-12-02T18:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-pdfs.svg",
+        "80@2x": "showcase/file-pdfs.svg"
+      },
+      "preview": {
+        "type": "image",
+        "src": "showcase/document-10.png",
+        "file": "showcase/document-10.pdf"
+      },
+      "source": null
+    },
+    {
+      "id": "live203",
+      "file": "User guide 03.pdf",
+      "name": "User guide 03.pdf",
+      "virtual": null,
+      "kind": "Pdfs",
+      "category": null,
+      "isDirectory": false,
+      "size": 1808,
+      "modified": "2026-12-01T19:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/file-pdfs.svg",
+        "80@2x": "showcase/file-pdfs.svg"
+      },
+      "preview": {
+        "type": "image",
+        "src": "showcase/document-11.png",
+        "file": "showcase/document-11.pdf"
+      },
+      "source": null
+    },
+    {
+      "id": "live204",
+      "file": "Counter-Strike 2",
+      "name": "Counter-Strike 2",
+      "virtual": null,
+      "kind": "Games",
+      "category": "Games",
+      "isDirectory": false,
+      "size": 2004,
+      "modified": "2026-12-03T08:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/steam-730.png",
+        "80@2x": "showcase/steam-730.png"
+      },
+      "preview": null,
+      "source": "https://shared.fastly.steamstatic.com/community_assets/images/apps/730/8dbc71957312bbd3baea65848b545be9eae2a355.jpg"
+    },
+    {
+      "id": "live205",
+      "file": "PUBG: BATTLEGROUNDS",
+      "name": "PUBG: BATTLEGROUNDS",
+      "virtual": null,
+      "kind": "Games",
+      "category": "Games",
+      "isDirectory": false,
+      "size": 2005,
+      "modified": "2026-12-02T09:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/steam-578080.png",
+        "80@2x": "showcase/steam-578080.png"
+      },
+      "preview": null,
+      "source": "https://shared.fastly.steamstatic.com/community_assets/images/apps/578080/609f27278aa70697c13bf99f32c5a0248c381f9d.jpg"
+    },
+    {
+      "id": "live206",
+      "file": "Dota 2",
+      "name": "Dota 2",
+      "virtual": null,
+      "kind": "Games",
+      "category": "Games",
+      "isDirectory": false,
+      "size": 2006,
+      "modified": "2026-12-01T10:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/steam-570.png",
+        "80@2x": "showcase/steam-570.png"
+      },
+      "preview": null,
+      "source": "https://shared.fastly.steamstatic.com/community_assets/images/apps/570/48eb825bb93787945065b460bdc109e395384ebf.jpg"
+    },
+    {
+      "id": "live207",
+      "file": "ROB RUN",
+      "name": "ROB RUN",
+      "virtual": null,
+      "kind": "Games",
+      "category": "Games",
+      "isDirectory": false,
+      "size": 2007,
+      "modified": "2026-12-03T11:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/steam-4262460.png",
+        "80@2x": "showcase/steam-4262460.png"
+      },
+      "preview": null,
+      "source": "https://shared.fastly.steamstatic.com/community_assets/images/apps/4262460/6925066dc70cf9453455a8c1db9539521a116f63.jpg"
+    },
+    {
+      "id": "live208",
+      "file": "Deadlock",
+      "name": "Deadlock",
+      "virtual": null,
+      "kind": "Games",
+      "category": "Games",
+      "isDirectory": false,
+      "size": 2008,
+      "modified": "2026-12-02T12:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/steam-1422450.png",
+        "80@2x": "showcase/steam-1422450.png"
+      },
+      "preview": null,
+      "source": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1422450/f6da1420a173324d49bcd470fa3eee781ad0fa5e.jpg"
+    },
+    {
+      "id": "live209",
+      "file": "Apex Legends™",
+      "name": "Apex Legends™",
+      "virtual": null,
+      "kind": "Games",
+      "category": "Games",
+      "isDirectory": false,
+      "size": 2009,
+      "modified": "2026-12-01T13:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/steam-1172470.png",
+        "80@2x": "showcase/steam-1172470.png"
+      },
+      "preview": null,
+      "source": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1172470/8986dd626da56db5f3fe09bc1b8871739de8b00d.jpg"
+    },
+    {
+      "id": "live210",
+      "file": "Slay the Spire 2",
+      "name": "Slay the Spire 2",
+      "virtual": null,
+      "kind": "Games",
+      "category": "Games",
+      "isDirectory": false,
+      "size": 2010,
+      "modified": "2026-12-03T14:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/steam-2868840.png",
+        "80@2x": "showcase/steam-2868840.png"
+      },
+      "preview": null,
+      "source": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2868840/f92b09dab91f1d1738f72fe0dd9be18dcc2901f9.jpg"
+    },
+    {
+      "id": "live211",
+      "file": "Tom Clancy's Rainbow Six Siege",
+      "name": "Tom Clancy's Rainbow Six Siege",
+      "virtual": null,
+      "kind": "Games",
+      "category": "Games",
+      "isDirectory": false,
+      "size": 2011,
+      "modified": "2026-12-02T15:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/steam-359550.png",
+        "80@2x": "showcase/steam-359550.png"
+      },
+      "preview": null,
+      "source": "https://shared.fastly.steamstatic.com/community_assets/images/apps/359550/624745d333ac54aedb1ee911013e2edb7722550e.jpg"
+    },
+    {
+      "id": "live212",
+      "file": "Call of Duty®",
+      "name": "Call of Duty®",
+      "virtual": null,
+      "kind": "Games",
+      "category": "Games",
+      "isDirectory": false,
+      "size": 2012,
+      "modified": "2026-12-01T16:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/steam-1938090.png",
+        "80@2x": "showcase/steam-1938090.png"
+      },
+      "preview": null,
+      "source": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1938090/8eaf32220060344996cbf11f697a4f4be943e5f3.jpg"
+    },
+    {
+      "id": "live213",
+      "file": "Grand Theft Auto V Enhanced",
+      "name": "Grand Theft Auto V Enhanced",
+      "virtual": null,
+      "kind": "Games",
+      "category": "Games",
+      "isDirectory": false,
+      "size": 2013,
+      "modified": "2026-12-03T17:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/steam-3240220.png",
+        "80@2x": "showcase/steam-3240220.png"
+      },
+      "preview": null,
+      "source": "https://shared.fastly.steamstatic.com/community_assets/images/apps/3240220/8355a7bbdb704f727bfba80ec56bc7228991338e.jpg"
+    },
+    {
+      "id": "live214",
+      "file": "Cyberpunk 2077",
+      "name": "Cyberpunk 2077",
+      "virtual": null,
+      "kind": "Games",
+      "category": "Games",
+      "isDirectory": false,
+      "size": 2014,
+      "modified": "2026-12-02T18:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/steam-1091500.png",
+        "80@2x": "showcase/steam-1091500.png"
+      },
+      "preview": null,
+      "source": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1091500/6897c3848f3e0350d512f59d5bae174a1e3739f9.jpg"
+    },
+    {
+      "id": "live215",
+      "file": "War Thunder",
+      "name": "War Thunder",
+      "virtual": null,
+      "kind": "Games",
+      "category": "Games",
+      "isDirectory": false,
+      "size": 2015,
+      "modified": "2026-12-01T19:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/steam-236390.png",
+        "80@2x": "showcase/steam-236390.png"
+      },
+      "preview": null,
+      "source": "https://shared.fastly.steamstatic.com/community_assets/images/apps/236390/c69fbafb6e9891314cc5df0fe6a659612c289bf9.jpg"
+    },
+    {
+      "id": "live216",
+      "file": "Red Dead Redemption 2",
+      "name": "Red Dead Redemption 2",
+      "virtual": null,
+      "kind": "Games",
+      "category": "Games",
+      "isDirectory": false,
+      "size": 2016,
+      "modified": "2026-12-03T08:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/steam-1174180.png",
+        "80@2x": "showcase/steam-1174180.png"
+      },
+      "preview": null,
+      "source": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1174180/5106abd9c1187a97f23295a0ba9470c94804ec6c.jpg"
+    },
+    {
+      "id": "live217",
+      "file": "Dead by Daylight",
+      "name": "Dead by Daylight",
+      "virtual": null,
+      "kind": "Games",
+      "category": "Games",
+      "isDirectory": false,
+      "size": 2017,
+      "modified": "2026-12-02T09:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/steam-381210.png",
+        "80@2x": "showcase/steam-381210.png"
+      },
+      "preview": null,
+      "source": "https://shared.fastly.steamstatic.com/community_assets/images/apps/381210/aa152097a700fd6f4707397ce41794ea30874790.jpg"
+    },
+    {
+      "id": "live218",
+      "file": "Geometry Dash",
+      "name": "Geometry Dash",
+      "virtual": null,
+      "kind": "Games",
+      "category": "Games",
+      "isDirectory": false,
+      "size": 2018,
+      "modified": "2026-12-01T10:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/steam-322170.png",
+        "80@2x": "showcase/steam-322170.png"
+      },
+      "preview": null,
+      "source": "https://shared.fastly.steamstatic.com/community_assets/images/apps/322170/7fb2e71773468dbd98d56c733b604c92f5ab0ad4.jpg"
+    },
+    {
+      "id": "live219",
+      "file": "Limbus Company",
+      "name": "Limbus Company",
+      "virtual": null,
+      "kind": "Games",
+      "category": "Games",
+      "isDirectory": false,
+      "size": 2019,
+      "modified": "2026-12-03T11:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/steam-1973530.png",
+        "80@2x": "showcase/steam-1973530.png"
+      },
+      "preview": null,
+      "source": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1973530/37cc38d5fff9b40f682abd05e7cb3f429629823c.jpg"
+    },
+    {
+      "id": "live220",
+      "file": "Marvel Rivals",
+      "name": "Marvel Rivals",
+      "virtual": null,
+      "kind": "Games",
+      "category": "Games",
+      "isDirectory": false,
+      "size": 2020,
+      "modified": "2026-12-02T12:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/steam-2767030.png",
+        "80@2x": "showcase/steam-2767030.png"
+      },
+      "preview": null,
+      "source": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2767030/839b4712925b95702ca56e0c4d399adf54f4d617.jpg"
+    },
+    {
+      "id": "live221",
+      "file": "Phantom Blade Zero",
+      "name": "Phantom Blade Zero",
+      "virtual": null,
+      "kind": "Games",
+      "category": "Games",
+      "isDirectory": false,
+      "size": 2021,
+      "modified": "2026-12-01T13:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/steam-4115450.png",
+        "80@2x": "showcase/steam-4115450.png"
+      },
+      "preview": null,
+      "source": "https://shared.fastly.steamstatic.com/community_assets/images/apps/4115450/ce420dc458dd3d7af276f48fbaa44a05876760dc.jpg"
+    },
+    {
+      "id": "live222",
+      "file": "Warframe",
+      "name": "Warframe",
+      "virtual": null,
+      "kind": "Games",
+      "category": "Games",
+      "isDirectory": false,
+      "size": 2022,
+      "modified": "2026-12-03T14:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/steam-230410.png",
+        "80@2x": "showcase/steam-230410.png"
+      },
+      "preview": null,
+      "source": "https://shared.fastly.steamstatic.com/community_assets/images/apps/230410/22064646470f4c53388ba87774c7ac10f0a91ffa.jpg"
+    },
+    {
+      "id": "live223",
+      "file": "Overwatch®",
+      "name": "Overwatch®",
+      "virtual": null,
+      "kind": "Games",
+      "category": "Games",
+      "isDirectory": false,
+      "size": 2023,
+      "modified": "2026-12-02T15:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/steam-2357570.png",
+        "80@2x": "showcase/steam-2357570.png"
+      },
+      "preview": null,
+      "source": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2357570/da42bd294c941d5947b1bc2c2b2efa1313d36a91.jpg"
+    },
+    {
+      "id": "live224",
+      "file": "HELLDIVERS 2",
+      "name": "HELLDIVERS 2",
+      "virtual": null,
+      "kind": "Games",
+      "category": "Games",
+      "isDirectory": false,
+      "size": 2024,
+      "modified": "2026-12-01T16:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/helldivers.png",
+        "80@2x": "showcase/helldivers.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live225",
+      "file": "VALORANT",
+      "name": "VALORANT",
+      "virtual": null,
+      "kind": "Games",
+      "category": "Games",
+      "isDirectory": false,
+      "size": 2025,
+      "modified": "2026-12-03T17:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/valorant.png",
+        "80@2x": "showcase/valorant.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live226",
+      "file": "Spotify",
+      "name": "Spotify",
+      "virtual": null,
+      "kind": "Apps",
+      "category": "MediaApps",
+      "isDirectory": false,
+      "size": 2026,
+      "modified": "2026-12-02T18:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/spotify.png",
+        "80@2x": "showcase/spotify.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live227",
+      "file": "Discord",
+      "name": "Discord",
+      "virtual": null,
+      "kind": "Apps",
+      "category": "Communication",
+      "isDirectory": false,
+      "size": 2027,
+      "modified": "2026-12-01T19:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/discord.png",
+        "80@2x": "showcase/discord.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live228",
+      "file": "Telegram",
+      "name": "Telegram",
+      "virtual": null,
+      "kind": "Apps",
+      "category": "Communication",
+      "isDirectory": false,
+      "size": 2028,
+      "modified": "2026-12-03T08:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/telegram.png",
+        "80@2x": "showcase/telegram.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live229",
+      "file": "Microsoft Edge",
+      "name": "Microsoft Edge",
+      "virtual": null,
+      "kind": "Apps",
+      "category": "Browsers",
+      "isDirectory": false,
+      "size": 2029,
+      "modified": "2026-12-02T09:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/edge.png",
+        "80@2x": "showcase/edge.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live230",
+      "file": "Steam",
+      "name": "Steam",
+      "virtual": null,
+      "kind": "Apps",
+      "category": "Games",
+      "isDirectory": false,
+      "size": 2030,
+      "modified": "2026-12-01T10:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/steam.png",
+        "80@2x": "showcase/steam.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live231",
+      "file": "VLC media player",
+      "name": "VLC media player",
+      "virtual": null,
+      "kind": "Apps",
+      "category": "MediaApps",
+      "isDirectory": false,
+      "size": 2031,
+      "modified": "2026-12-03T11:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/vlc.png",
+        "80@2x": "showcase/vlc.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live232",
+      "file": "Apple Music",
+      "name": "Apple Music",
+      "virtual": null,
+      "kind": "Apps",
+      "category": "MediaApps",
+      "isDirectory": false,
+      "size": 2032,
+      "modified": "2026-12-02T12:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/apple-music.png",
+        "80@2x": "showcase/apple-music.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live233",
+      "file": "Mixora",
+      "name": "Mixora",
+      "virtual": null,
+      "kind": "Apps",
+      "category": "MediaApps",
+      "isDirectory": false,
+      "size": 2033,
+      "modified": "2026-12-01T13:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/mixora.png",
+        "80@2x": "showcase/mixora.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live234",
+      "file": "Hotpad",
+      "name": "Hotpad",
+      "virtual": null,
+      "kind": "Apps",
+      "category": "Utilities",
+      "isDirectory": false,
+      "size": 2034,
+      "modified": "2026-12-03T14:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/hotpad.png",
+        "80@2x": "showcase/hotpad.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live235",
+      "file": "GlideSnap",
+      "name": "GlideSnap",
+      "virtual": null,
+      "kind": "Apps",
+      "category": "Utilities",
+      "isDirectory": false,
+      "size": 2035,
+      "modified": "2026-12-02T15:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/glidesnap.png",
+        "80@2x": "showcase/glidesnap.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live236",
+      "file": "SpotiDrop",
+      "name": "SpotiDrop",
+      "virtual": null,
+      "kind": "Apps",
+      "category": "MediaApps",
+      "isDirectory": false,
+      "size": 2036,
+      "modified": "2026-12-01T16:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/spotidrop.png",
+        "80@2x": "showcase/spotidrop.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live237",
+      "file": "LunaDock",
+      "name": "LunaDock",
+      "virtual": null,
+      "kind": "Apps",
+      "category": "Utilities",
+      "isDirectory": false,
+      "size": 2037,
+      "modified": "2026-12-03T17:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/lunadock.png",
+        "80@2x": "showcase/lunadock.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live238",
+      "file": "vOrganizer",
+      "name": "vOrganizer",
+      "virtual": null,
+      "kind": "Apps",
+      "category": "Utilities",
+      "isDirectory": false,
+      "size": 2038,
+      "modified": "2026-12-02T18:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/vorganizer.png",
+        "80@2x": "showcase/vorganizer.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live239",
+      "file": "Aurora Radios",
+      "name": "Aurora Radios",
+      "virtual": null,
+      "kind": "Apps",
+      "category": "MediaApps",
+      "isDirectory": false,
+      "size": 2039,
+      "modified": "2026-12-01T19:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/aurora.png",
+        "80@2x": "showcase/aurora.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live240",
+      "file": "ViceSonar",
+      "name": "ViceSonar",
+      "virtual": null,
+      "kind": "Apps",
+      "category": "MediaApps",
+      "isDirectory": false,
+      "size": 2040,
+      "modified": "2026-12-03T08:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/vicesonar.png",
+        "80@2x": "showcase/vicesonar.png"
+      },
+      "preview": null,
+      "source": null
+    },
+    {
+      "id": "live241",
+      "file": "Notchify",
+      "name": "Notchify",
+      "virtual": null,
+      "kind": "Apps",
+      "category": "Utilities",
+      "isDirectory": false,
+      "size": 2041,
+      "modified": "2026-12-02T09:00:00",
+      "created": "2026-11-12T10:00:00",
+      "icons": {
+        "48@1x": "showcase/notchify.png",
+        "80@2x": "showcase/notchify.png"
+      },
+      "preview": null,
+      "source": null
+    }
+  ],
+  "stacks": {
+    "System": {
+      "glyph": "",
+      "color": "#0EA5E9",
+      "order": 0
+    },
+    "Folders": {
+      "glyph": "",
+      "color": "#3B82F6",
+      "order": 1
+    },
+    "Shortcuts": {
+      "glyph": "",
+      "color": "#14B8A6",
+      "order": 8
+    },
+    "Apps": {
+      "glyph": "",
+      "color": "#6366F1",
+      "order": 9
+    },
+    "Games": {
+      "glyph": "",
+      "color": "#84CC16",
+      "order": 2
+    },
+    "Communication": {
+      "glyph": "",
+      "color": "#2563EB",
+      "order": 3
+    },
+    "MediaApps": {
+      "glyph": "",
+      "color": "#DB2777",
+      "order": 4
+    },
+    "Browsers": {
+      "glyph": "",
+      "color": "#0891B2",
+      "order": 5
+    },
+    "CreativeApps": {
+      "glyph": "",
+      "color": "#9333EA",
+      "order": 6
+    },
+    "Utilities": {
+      "glyph": "",
+      "color": "#475569",
+      "order": 7
+    },
+    "Images": {
+      "glyph": "",
+      "color": "#22C55E",
+      "order": 10
+    },
+    "Pdfs": {
+      "glyph": "",
+      "color": "#E5252A",
+      "order": 14
+    },
+    "Word": {
+      "glyph": "",
+      "color": "#2B579A",
+      "order": 11
+    },
+    "Documents": {
+      "glyph": "",
+      "color": "#64748B",
+      "order": 15
+    },
+    "Spreadsheets": {
+      "glyph": "",
+      "color": "#217346",
+      "order": 12
+    },
+    "Presentations": {
+      "glyph": "",
+      "color": "#D24726",
+      "order": 13
+    },
+    "Videos": {
+      "glyph": "",
+      "color": "#A855F7",
+      "order": 16
+    },
+    "Music": {
+      "glyph": "",
+      "color": "#EC4899",
+      "order": 17
+    },
+    "Models3D": {
+      "glyph": "",
+      "color": "#F97316",
+      "order": 18
+    },
+    "Archives": {
+      "glyph": "",
+      "color": "#A16207",
+      "order": 19
+    },
+    "Code": {
+      "glyph": "",
+      "color": "#64748B",
+      "order": 20
+    },
+    "Other": {
+      "glyph": "",
+      "color": "#6B7280",
+      "order": 21
+    },
+    "Today": {
+      "glyph": "",
+      "color": "#3B82F6",
+      "order": 0
+    },
+    "Yesterday": {
+      "glyph": "",
+      "color": "#6366F1",
+      "order": 1
+    },
+    "Previous7Days": {
+      "glyph": "",
+      "color": "#8B5CF6",
+      "order": 2
+    },
+    "Previous30Days": {
+      "glyph": "",
+      "color": "#A855F7",
+      "order": 3
+    },
+    "ThisYear": {
+      "glyph": "",
+      "color": "#64748B",
+      "order": 4
+    },
+    "Older": {
+      "glyph": "",
+      "color": "#6B7280",
+      "order": 5
+    }
+  },
+  "showcase": {
+    "steamSource": "https://api.steampowered.com/ISteamChartsService/GetMostPlayedGames/v1/",
+    "retrieved": "2026-12-03",
+    "games": [
+      {
+        "appid": 730,
+        "name": "Counter-Strike 2",
+        "rank": 1,
+        "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/730/8dbc71957312bbd3baea65848b545be9eae2a355.jpg"
+      },
+      {
+        "appid": 578080,
+        "name": "PUBG: BATTLEGROUNDS",
+        "rank": 2,
+        "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/578080/609f27278aa70697c13bf99f32c5a0248c381f9d.jpg"
+      },
+      {
+        "appid": 570,
+        "name": "Dota 2",
+        "rank": 3,
+        "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/570/48eb825bb93787945065b460bdc109e395384ebf.jpg"
+      },
+      {
+        "appid": 4262460,
+        "name": "ROB RUN",
+        "rank": 5,
+        "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/4262460/6925066dc70cf9453455a8c1db9539521a116f63.jpg"
+      },
+      {
+        "appid": 1422450,
+        "name": "Deadlock",
+        "rank": 6,
+        "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1422450/f6da1420a173324d49bcd470fa3eee781ad0fa5e.jpg"
+      },
+      {
+        "appid": 1172470,
+        "name": "Apex Legends™",
+        "rank": 7,
+        "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1172470/8986dd626da56db5f3fe09bc1b8871739de8b00d.jpg"
+      },
+      {
+        "appid": 2868840,
+        "name": "Slay the Spire 2",
+        "rank": 8,
+        "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2868840/f92b09dab91f1d1738f72fe0dd9be18dcc2901f9.jpg"
+      },
+      {
+        "appid": 359550,
+        "name": "Tom Clancy's Rainbow Six Siege",
+        "rank": 9,
+        "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/359550/624745d333ac54aedb1ee911013e2edb7722550e.jpg"
+      },
+      {
+        "appid": 1938090,
+        "name": "Call of Duty®",
+        "rank": 10,
+        "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1938090/8eaf32220060344996cbf11f697a4f4be943e5f3.jpg"
+      },
+      {
+        "appid": 3240220,
+        "name": "Grand Theft Auto V Enhanced",
+        "rank": 11,
+        "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/3240220/8355a7bbdb704f727bfba80ec56bc7228991338e.jpg"
+      },
+      {
+        "appid": 1091500,
+        "name": "Cyberpunk 2077",
+        "rank": 12,
+        "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1091500/6897c3848f3e0350d512f59d5bae174a1e3739f9.jpg"
+      },
+      {
+        "appid": 236390,
+        "name": "War Thunder",
+        "rank": 13,
+        "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/236390/c69fbafb6e9891314cc5df0fe6a659612c289bf9.jpg"
+      },
+      {
+        "appid": 1174180,
+        "name": "Red Dead Redemption 2",
+        "rank": 14,
+        "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1174180/5106abd9c1187a97f23295a0ba9470c94804ec6c.jpg"
+      },
+      {
+        "appid": 381210,
+        "name": "Dead by Daylight",
+        "rank": 15,
+        "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/381210/aa152097a700fd6f4707397ce41794ea30874790.jpg"
+      },
+      {
+        "appid": 322170,
+        "name": "Geometry Dash",
+        "rank": 16,
+        "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/322170/7fb2e71773468dbd98d56c733b604c92f5ab0ad4.jpg"
+      },
+      {
+        "appid": 1973530,
+        "name": "Limbus Company",
+        "rank": 17,
+        "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1973530/37cc38d5fff9b40f682abd05e7cb3f429629823c.jpg"
+      },
+      {
+        "appid": 2767030,
+        "name": "Marvel Rivals",
+        "rank": 18,
+        "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2767030/839b4712925b95702ca56e0c4d399adf54f4d617.jpg"
+      },
+      {
+        "appid": 4115450,
+        "name": "Phantom Blade Zero",
+        "rank": 19,
+        "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/4115450/ce420dc458dd3d7af276f48fbaa44a05876760dc.jpg"
+      },
+      {
+        "appid": 230410,
+        "name": "Warframe",
+        "rank": 20,
+        "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/230410/22064646470f4c53388ba87774c7ac10f0a91ffa.jpg"
+      },
+      {
+        "appid": 2357570,
+        "name": "Overwatch®",
+        "rank": 21,
+        "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2357570/da42bd294c941d5947b1bc2c2b2efa1313d36a91.jpg"
+      }
+    ]
+  }
+}
