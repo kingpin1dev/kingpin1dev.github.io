@@ -57,6 +57,12 @@ body.sk-lunadock .stage .stage-frame,body.sk-lunadock .stage-frame{border:0;bord
 body.sk-lunadock .stage .stage-frame{transform:none!important}
 body.sk-lunadock .stage-note{display:none}
 body.sk-lunadock iframe[src*="/luna-demo/studio/"]{color-scheme:light;background:transparent}
+body.sk-lunadock .ld-feature-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px 24px}
+body.sk-lunadock .ld-feature-grid .ic{display:grid;place-items:center;width:36px;height:36px;border:1px solid var(--line2);border-radius:50%;background:#fff;color:var(--navy);margin-bottom:14px}
+body.sk-lunadock .ld-feature-grid h3{font-size:17px;margin:0 0 8px;color:var(--text)}
+body.sk-lunadock .ld-feature-grid p{font-size:14px;line-height:1.7;margin:0;color:var(--muted)}
+@media(max-width:900px){body.sk-lunadock .ld-feature-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:540px){body.sk-lunadock .ld-feature-grid{grid-template-columns:1fr}}
 
 /* stats: three big numerals on a line, no boxes */
 body.sk-lunadock .stats{display:flex;flex-wrap:wrap;justify-content:center;border:0;border-radius:0;background:none;gap:0;margin-top:20px}

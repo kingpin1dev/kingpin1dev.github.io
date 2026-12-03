@@ -156,7 +156,7 @@ def shell(slug: str, app: dict, lang: str, kind: str, title: str, desc: str, bod
     if sk:
         fonts_head = ""
         skin_link = (f'\n<link rel="stylesheet" href="/app-sites/layouts.css?v={ASSET_V}">'
-                     f'\n<link rel="stylesheet" href="/app-sites/skins/{slug}.css?v={"20261203-demo-large" if slug == "lunadock" else ASSET_V}">')
+                     f'\n<link rel="stylesheet" href="/app-sites/skins/{slug}.css?v={"20261203-single-demo" if slug == "lunadock" else ASSET_V}">')
     else:
         fonts_head = ('<link rel="preconnect" href="https://fonts.googleapis.com">\n<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
                       '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">\n')
@@ -368,6 +368,14 @@ def home_page(slug: str, app: dict, lang: str) -> str:
     features = (f'<section id="features"><div class="wrap">{sec_head(s["feat"], c["features_title"])}<div class="fs rv" id="explorer" data-kind="{demo["kind"]}" data-scenes="{e(json.dumps(scenes))}">'
                 f'<div class="tabs" role="tablist" aria-orientation="vertical" aria-label="{e(s["feat"])}">{tabs}</div>'
                 f'<div class="fs-stage" id="explorer-stage" role="tabpanel"><div class="stage-frame">{demo2}</div><p class="stage-note">{e(hd["explorer_note"])}</p></div></div></div></section>')
+    if slug == "lunadock":
+        # One interactive demo in the hero. Lower sections explain it without mounting extra iframe copies.
+        how = (f'<section id="how"><div class="wrap">{sec_head(app["name"], c["steps_title"])}'
+               f'<div class="story-steps">{story_steps}</div></div></section>')
+        cards = "".join(f'<article><span class="ic">{B.icon(ic)}</span><h3>{e(title)}</h3><p>{e(description)}</p></article>'
+                        for ic, title, description in c["features"])
+        features = (f'<section id="features"><div class="wrap">{sec_head(s["feat"], c["features_title"])}'
+                    f'<div class="ld-feature-grid rv">{cards}</div></div></section>')
     specs = "".join(f'<div class="spec"><small>{e(k)}</small><p>{e(v)}</p></div>' for k, v in c["details"])
     specs_sec = f'<section><div class="wrap"><div class="specs rv">{specs}</div></div></section>'
     cmp_cards = "".join(f'<article class="cmp rv"><h3 class="t">{e(n)}</h3><span class="tag">{e(tag)}</span><h3 class="k">{e(s["pick"])}</h3><p>{e(pick)}</p></article>' for n, tag, _sh, _df, pick in D["compare"]["items"])
