@@ -66,7 +66,7 @@ STORE = "https://apps.microsoft.com/detail/{}"
 APPS: dict[str, dict] = {
     "lunadock": {
         "name": "LunaDock", "icon": "/img/lunadock.png", "store": "9NZKGTR475CG", "accent": "#7dd3fc", "accent2": "#a78bfa",
-        "category": "UtilitiesApplication", "demo": {"kind": "frame", "src": "/luna-demo/studio/index.html?v=20261203", "w": 1100, "h": 734, "lang": True},
+        "category": "UtilitiesApplication", "demo": {"kind": "frame", "src": "/luna-demo/studio/index.html?v=20261203b", "w": 1100, "h": 600, "lang": True},
         "privacy": "https://kingpindev.com/lunadock-privacy-policy",
         "en": {
             "title": "LunaDock: tidy desktop stacks for Windows",

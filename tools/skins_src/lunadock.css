@@ -43,11 +43,11 @@ body.sk-lunadock{
 .sk-lunadock .btn-g:hover{background:var(--s3)}
 .sk-lunadock .trust{color:var(--soft)}.sk-lunadock .trust .rate{color:var(--text)}
 .sk-lunadock .stage{isolation:isolate}
-.sk-lunadock .stage::after{inset:auto;left:7%;right:-7%;top:16px;bottom:-16px;height:auto;filter:none;border-radius:34px;background:#d9defa;z-index:-1}
-.sk-lunadock .stage::before{content:"";position:absolute;left:3.5%;right:-3.5%;top:8px;bottom:-8px;border-radius:32px;background:#e8ebff;z-index:-1;box-shadow:0 30px 60px rgba(20,26,58,.12)}
-.sk-lunadock .stage .stage-frame,.sk-lunadock .stage-frame{border-color:rgba(20,26,58,.14);box-shadow:0 30px 70px rgba(20,26,58,.18);background:#fff}
+.sk-lunadock .stage::after,.sk-lunadock .stage::before{display:none}
+.sk-lunadock .stage .stage-frame,.sk-lunadock .stage-frame{border:0;border-radius:0;box-shadow:none;background:transparent;overflow:visible}
 .sk-lunadock .stage .stage-frame{transform:none!important}
-.sk-lunadock .stage-note{color:var(--soft)}
+.sk-lunadock .stage-note{display:none}
+.sk-lunadock iframe[src*="/luna-demo/studio/"]{color-scheme:light;background:transparent}
 
 /* stats: three big numerals on a line, no boxes */
 .sk-lunadock .stats{display:flex;flex-wrap:wrap;justify-content:center;border:0;border-radius:0;background:none;gap:0;margin-top:20px}

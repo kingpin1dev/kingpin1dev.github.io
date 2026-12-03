@@ -280,6 +280,8 @@
     set(patch) { desk.set(patch); updateControls(); },
     expand(key) { desk.expand(key); },
     collapse() { desk.collapseAll(); },
+    preview(key,index=0) { const item=desk.stacks.get(key)?.items[index];if(item)showPreview(item); },
+    dismissPreview:closePreview,
     async language(code) {
       if (!i18n[code]) i18n[code] = await loadJson(`i18n/${code}.json`);
       desk.setLanguage(code, i18n[code], i18n.en); desk.rebuild();

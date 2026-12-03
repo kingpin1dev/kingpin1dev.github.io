@@ -38,8 +38,9 @@
   @media (max-width: 860px) { .app { grid-template-columns: 1fr; height: auto; } aside { border-left: 0; border-top: 1px solid var(--line); } }
 </style>
 <script>if (new URLSearchParams(location.search).get("capture")) document.documentElement.classList.add("cap");</script>
+<link rel="stylesheet" href="presentation.css?v=20261203b">
 </head>
-<body>
+<body class="presentation">
 <div class="app">
   <div class="stage"><canvas id="live" tabindex="0"></canvas><div id="load-status" role="status">LunaDock yükleniyor…</div>
     <section id="quick-look" role="dialog" aria-modal="true" aria-labelledby="preview-title" hidden>
@@ -75,10 +76,10 @@
     <div class="row" data-set="groupSystemIcons" data-bool><button data-v="true" class="on">Yığında</button><button data-v="false">Ayrı</button></div>
   </aside>
 </div>
-<script src="kit.js?v=20261203"></script>
-<script src="desktop.js?v=20261203"></script>
-<script src="menus.js?v=20261203"></script>
-<script src="live.js?v=20261203"></script>
+<script src="kit.js?v=20261203b"></script>
+<script src="desktop.js?v=20261203b"></script>
+<script src="menus.js?v=20261203b"></script>
+<script src="live.js?v=20261203b"></script>
 <script>
 (function () {
   if (new URLSearchParams(location.search).get("capture")) document.body.classList.add("capture");
@@ -98,5 +99,6 @@
   }));
 })();
 </script>
+<script src="presentation.js?v=20261203b"></script>
 </body>
 </html>
